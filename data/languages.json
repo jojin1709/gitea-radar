@@ -1,8 +1,8 @@
 [
   {
     "name": "Go",
-    "count": 56,
-    "totalStars": 1534,
+    "count": 59,
+    "totalStars": 1538,
     "color": "#00ADD8",
     "topRepositories": [
       "xorm/xorm",
@@ -14,20 +14,20 @@
   },
   {
     "name": "Markdown",
-    "count": 8,
-    "totalStars": 261,
+    "count": 10,
+    "totalStars": 262,
     "color": "#64748B",
     "topRepositories": [
       "gitea/awesome-gitea",
       "xorm/manual-zh-CN",
       "gitea/gitea-tea-skill",
-      "Maissour3/technical-references",
-      "TGSWarmth/TGS_Warmth"
+      "howardzhow/Veliki_Zavorushennya",
+      "damengzhu/Pheasant-website"
     ]
   },
   {
     "name": "Java",
-    "count": 21,
+    "count": 16,
     "totalStars": 181,
     "color": "#B07219",
     "topRepositories": [
@@ -40,8 +40,8 @@
   },
   {
     "name": "JavaScript",
-    "count": 34,
-    "totalStars": 116,
+    "count": 37,
+    "totalStars": 119,
     "color": "#F1E05A",
     "topRepositories": [
       "DuarteSantos/openGym",
@@ -63,7 +63,7 @@
   },
   {
     "name": "C++",
-    "count": 8,
+    "count": 7,
     "totalStars": 65,
     "color": "#F34B7D",
     "topRepositories": [
@@ -76,7 +76,7 @@
   },
   {
     "name": "TypeScript",
-    "count": 17,
+    "count": 21,
     "totalStars": 62,
     "color": "#3178C6",
     "topRepositories": [
@@ -89,75 +89,65 @@
   },
   {
     "name": "C#",
-    "count": 9,
+    "count": 12,
     "totalStars": 51,
     "color": "#64748B",
     "topRepositories": [
       "BladeMight/Mahou",
       "Eldesan/wotlk-windows-launcher",
       "aHuddini/UniPlaySong",
-      "bmatei/OPEN-SOURCE-Minimal-Web-Browser",
-      "Maksim_Karpov/winPizzaHub"
+      "kaan38/NexoraMenu-Android",
+      "kaan38/NexoraMenu"
     ]
   },
   {
     "name": "HTML",
-    "count": 9,
-    "totalStars": 34,
+    "count": 8,
+    "totalStars": 35,
     "color": "#E34C26",
     "topRepositories": [
       "gitea/theme",
       "gitea/website",
       "xorm/website2",
-      "thebenmeadows/tbm",
-      "Qiu_Xiao/Command_Center"
+      "zatera/Koch-Method-vs.-Farnsworth-Method",
+      "agent-skills/agent-skills"
     ]
   },
   {
     "name": "Python",
-    "count": 40,
-    "totalStars": 32,
+    "count": 37,
+    "totalStars": 30,
     "color": "#3572A5",
     "topRepositories": [
       "yige/github2gitea",
       "MyEMS/MyEMS",
       "vsnits/Phibrajry",
       "nazdridoy/ngpt",
-      "HafiziRuslan/MMDVM-LastHeard"
+      "localhomie/trade-os"
     ]
   },
   {
     "name": "Dockerfile",
-    "count": 2,
+    "count": 3,
     "totalStars": 29,
     "color": "#64748B",
     "topRepositories": [
       "gitea/runner-images",
-      "lunny/slides"
+      "lunny/slides",
+      "muse-spark-agent/muse-pool"
     ]
   },
   {
     "name": "Shell",
-    "count": 13,
+    "count": 12,
     "totalStars": 26,
     "color": "#89E051",
     "topRepositories": [
       "QYG2297248353/appstore-1panel",
       "gitea/test-openldap",
-      "zaccesss/dotfiles",
-      "naver-clouds/cdn",
-      "gitdeeper16/NASA-GATEWAY"
-    ]
-  },
-  {
-    "name": "Ruby",
-    "count": 3,
-    "totalStars": 21,
-    "color": "#701516",
-    "topRepositories": [
-      "gitea/homebrew-gitea",
-      "HomebrewUpdateBot/brew",
-      "xy/aptools"
+      "Han/Han.GJK",
+      "gitdeeper16/NASA-GATEWAY",
+      "Gtajisan/Action-Recovery-Builder"
     ]
   },
   {
@@ -171,16 +161,13 @@
     ]
   },
   {
-    "name": "C",
-    "count": 14,
-    "totalStars": 16,
-    "color": "#555555",
+    "name": "Ruby",
+    "count": 2,
+    "totalStars": 21,
+    "color": "#701516",
     "topRepositories": [
-      "rozhuk.im/freebsd",
-      "SeeTheWall/shader-desk",
-      "postgis/postgis",
-      "Cosmuer_Paro/Paro_archived_resource_object",
-      "IceThorn/SimpleTerminal"
+      "gitea/homebrew-gitea",
+      "xy/aptools"
     ]
   },
   {
@@ -196,41 +183,54 @@
     ]
   },
   {
+    "name": "C",
+    "count": 14,
+    "totalStars": 15,
+    "color": "#555555",
+    "topRepositories": [
+      "rozhuk.im/freebsd",
+      "SeeTheWall/shader-desk",
+      "theweathervane/a3mx",
+      "postgis/postgis",
+      "gabordemooij/xoscript"
+    ]
+  },
+  {
     "name": "Vue",
-    "count": 5,
+    "count": 4,
     "totalStars": 11,
     "color": "#41B883",
     "topRepositories": [
       "gerazo/eltelive",
       "sapk/explore-webapp",
       "WebPlay/client",
-      "carloscaamal24/solicitud_pagos",
       "Harrytion/jellyfin-vue"
     ]
   },
   {
     "name": "CSS",
-    "count": 4,
+    "count": 5,
     "totalStars": 10,
     "color": "#563D7C",
     "topRepositories": [
       "goftp/ftpd",
       "pooneyy/1Panel-Appstore",
+      "jefflance/chezmoi",
       "MushCay/Simulacion-Memorama",
       "fadisuleiman1991/version2-frontend"
     ]
   },
   {
     "name": "Rust",
-    "count": 8,
+    "count": 5,
     "totalStars": 7,
     "color": "#DEA584",
     "topRepositories": [
       "pipelight/pipelight",
       "Goubayu_WuTeng/Turtle-WOW-BENILLA",
-      "fm-elpac/pm-sysd-w",
+      "tyler274/dabney-moe",
       "woolster2020/vc",
-      "tyler274/dabney-moe"
+      "fm-elpac/pm-sysd-w"
     ]
   },
   {
@@ -244,12 +244,11 @@
   },
   {
     "name": "PowerShell",
-    "count": 4,
+    "count": 3,
     "totalStars": 4,
     "color": "#64748B",
     "topRepositories": [
       "naz888z/workflow-playbook",
-      "DAEMON-404/daemon-sec-cheatsheet",
       "anhtn512/burp-burp",
       "mureeb/burp-pro"
     ]
@@ -269,9 +268,9 @@
     "totalStars": 3,
     "color": "#A97BFF",
     "topRepositories": [
+      "Griefed/ServerPackCreator",
       "lingyicute/repoPackage",
-      "byehi98/okish-morphe-patches",
-      "Griefed/ServerPackCreator"
+      "byehi98/okish-morphe-patches"
     ]
   },
   {
@@ -297,13 +296,12 @@
   },
   {
     "name": "Lua",
-    "count": 4,
+    "count": 3,
     "totalStars": 1,
     "color": "#000080",
     "topRepositories": [
-      "Snez112/delta_force_lua",
       "cru-sh/wow1.14",
-      "Vdev/gruvbox-dots",
+      "Snez112/delta_force_lua",
       "YCaTGameRT/CaT_VoxeLibre_Tools"
     ]
   },
@@ -319,21 +317,31 @@
     ]
   },
   {
+    "name": "Batchfile",
+    "count": 2,
+    "totalStars": 1,
+    "color": "#64748B",
+    "topRepositories": [
+      "zcxt-public/zcxt-updates",
+      "andry81/contools"
+    ]
+  },
+  {
+    "name": "templ",
+    "count": 1,
+    "totalStars": 1,
+    "color": "#64748B",
+    "topRepositories": [
+      "magicedy/scoop-bucket-m"
+    ]
+  },
+  {
     "name": "Smarty",
     "count": 1,
     "totalStars": 1,
     "color": "#64748B",
     "topRepositories": [
       "vquie/act_runner-helm"
-    ]
-  },
-  {
-    "name": "Batchfile",
-    "count": 1,
-    "totalStars": 1,
-    "color": "#64748B",
-    "topRepositories": [
-      "andry81/contools"
     ]
   },
   {
@@ -356,21 +364,11 @@
   },
   {
     "name": "PHP",
-    "count": 2,
+    "count": 1,
     "totalStars": 0,
     "color": "#4F5D95",
     "topRepositories": [
-      "mrsokol491/gitproject",
-      "teamlead/3davto"
-    ]
-  },
-  {
-    "name": "AsciiDoc",
-    "count": 1,
-    "totalStars": 0,
-    "color": "#64748B",
-    "topRepositories": [
-      "GravitonForge/Bookmarks"
+      "mrsokol491/gitproject"
     ]
   },
   {
@@ -383,21 +381,21 @@
     ]
   },
   {
+    "name": "Standard ML",
+    "count": 1,
+    "totalStars": 0,
+    "color": "#64748B",
+    "topRepositories": [
+      "zcxt-public/controls"
+    ]
+  },
+  {
     "name": "CSV",
     "count": 1,
     "totalStars": 0,
     "color": "#64748B",
     "topRepositories": [
       "ELMASRY/Elmasry-storage-worker"
-    ]
-  },
-  {
-    "name": "Erlang",
-    "count": 1,
-    "totalStars": 0,
-    "color": "#64748B",
-    "topRepositories": [
-      "Benkentt/blinkApp"
     ]
   },
   {

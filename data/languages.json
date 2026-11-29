@@ -1,8 +1,8 @@
 [
   {
     "name": "Go",
-    "count": 59,
-    "totalStars": 1536,
+    "count": 58,
+    "totalStars": 1535,
     "color": "#00ADD8",
     "topRepositories": [
       "xorm/xorm",
@@ -14,20 +14,20 @@
   },
   {
     "name": "Markdown",
-    "count": 9,
-    "totalStars": 262,
+    "count": 10,
+    "totalStars": 261,
     "color": "#64748B",
     "topRepositories": [
       "gitea/awesome-gitea",
       "xorm/manual-zh-CN",
       "gitea/gitea-tea-skill",
-      "howardzhow/Veliki_Zavorushennya",
-      "damengzhu/Pheasant-website"
+      "Maissour3/technical-references",
+      "dsadsawef/gdgcnbff"
     ]
   },
   {
     "name": "Java",
-    "count": 16,
+    "count": 15,
     "totalStars": 181,
     "color": "#B07219",
     "topRepositories": [
@@ -40,7 +40,7 @@
   },
   {
     "name": "JavaScript",
-    "count": 40,
+    "count": 34,
     "totalStars": 119,
     "color": "#F1E05A",
     "topRepositories": [
@@ -63,21 +63,21 @@
   },
   {
     "name": "C++",
-    "count": 7,
+    "count": 6,
     "totalStars": 65,
     "color": "#F34B7D",
     "topRepositories": [
       "akouzoukos/apotris",
       "JerryALT/iw3sp_mod",
       "sasko.usinov/orbitiny-desktop",
-      "DeQxJ00/apotris-vita-port",
-      "Gamehopper/Hop-tunes"
+      "lplyusnin/proxy",
+      "fainted09/FiveM-Mod-Menu"
     ]
   },
   {
     "name": "TypeScript",
-    "count": 21,
-    "totalStars": 62,
+    "count": 24,
+    "totalStars": 63,
     "color": "#3178C6",
     "topRepositories": [
       "gitea/docs",
@@ -89,41 +89,41 @@
   },
   {
     "name": "C#",
-    "count": 11,
-    "totalStars": 52,
+    "count": 14,
+    "totalStars": 54,
     "color": "#64748B",
     "topRepositories": [
       "BladeMight/Mahou",
       "Eldesan/wotlk-windows-launcher",
-      "aHuddini/UniPlaySong",
-      "kaan38/NexoraMenu-Android",
-      "kaan38/NexoraMenu"
+      "pepeshima/pepemoments",
+      "MrDrone-ru/Mahou_ney",
+      "qornwh/ProjectP_Client"
+    ]
+  },
+  {
+    "name": "HTML",
+    "count": 13,
+    "totalStars": 35,
+    "color": "#E34C26",
+    "topRepositories": [
+      "gitea/theme",
+      "gitea/website",
+      "xorm/website2",
+      "firavoyage/blogging",
+      "GShang2025/cnbook"
     ]
   },
   {
     "name": "Python",
-    "count": 42,
-    "totalStars": 34,
+    "count": 38,
+    "totalStars": 31,
     "color": "#3572A5",
     "topRepositories": [
       "yige/github2gitea",
       "MyEMS/MyEMS",
       "vsnits/Phibrajry",
       "nazdridoy/ngpt",
-      "HafiziRuslan/MMDVM-LastHeard"
-    ]
-  },
-  {
-    "name": "HTML",
-    "count": 9,
-    "totalStars": 34,
-    "color": "#E34C26",
-    "topRepositories": [
-      "gitea/theme",
-      "gitea/website",
-      "xorm/website2",
-      "thebenmeadows/tbm",
-      "lanticy/cAssets"
+      "localhomie/trade-os"
     ]
   },
   {
@@ -139,15 +139,15 @@
   },
   {
     "name": "Shell",
-    "count": 16,
-    "totalStars": 27,
+    "count": 11,
+    "totalStars": 26,
     "color": "#89E051",
     "topRepositories": [
       "QYG2297248353/appstore-1panel",
       "gitea/test-openldap",
-      "WS-CatGirl/Arch-Auto-Install",
-      "mcereda/oam",
-      "nick-stupendous/Sidero-Lithos"
+      "Han/Han.GJK",
+      "Gtajisan/Action-Recovery-Builder",
+      "fasheng/magisk-modules"
     ]
   },
   {
@@ -171,28 +171,29 @@
     ]
   },
   {
-    "name": "C",
-    "count": 15,
-    "totalStars": 17,
-    "color": "#555555",
-    "topRepositories": [
-      "rozhuk.im/freebsd",
-      "SeeTheWall/shader-desk",
-      "postgis/postgis",
-      "Cosmuer_Paro/Paro_archived_resource_object",
-      "gabordemooij/xoscript"
-    ]
-  },
-  {
     "name": "Makefile",
-    "count": 4,
+    "count": 5,
     "totalStars": 16,
     "color": "#64748B",
     "topRepositories": [
       "rozhuk.im/freebsd-ports",
       "gitea/actions-proto-def",
+      "amisuke/proprietary_vendor_xiaomi_pipa",
       "dxm369/freebsd-ports",
       "gitea/redirects"
+    ]
+  },
+  {
+    "name": "C",
+    "count": 12,
+    "totalStars": 15,
+    "color": "#555555",
+    "topRepositories": [
+      "rozhuk.im/freebsd",
+      "SeeTheWall/shader-desk",
+      "theweathervane/a3mx",
+      "postgis/postgis",
+      "gabordemooij/xoscript"
     ]
   },
   {
@@ -209,14 +210,13 @@
   },
   {
     "name": "CSS",
-    "count": 4,
-    "totalStars": 10,
+    "count": 3,
+    "totalStars": 11,
     "color": "#563D7C",
     "topRepositories": [
       "goftp/ftpd",
       "pooneyy/1Panel-Appstore",
-      "curben/blog",
-      "MushCay/Simulacion-Memorama"
+      "scorpp13/hypr-void"
     ]
   },
   {
@@ -227,9 +227,9 @@
     "topRepositories": [
       "pipelight/pipelight",
       "Goubayu_WuTeng/Turtle-WOW-BENILLA",
-      "tyler274/dabney-moe",
+      "tda_45/Night-Survivor-Remaster",
       "woolster2020/vc",
-      "zaccesss/zacess"
+      "tyler274/dabney-moe"
     ]
   },
   {
@@ -239,18 +239,6 @@
     "color": "#64748B",
     "topRepositories": [
       "mc36/freeRtr"
-    ]
-  },
-  {
-    "name": "Kotlin",
-    "count": 4,
-    "totalStars": 4,
-    "color": "#A97BFF",
-    "topRepositories": [
-      "lingyicute/repoPackage",
-      "starclimber/TinyMCServer",
-      "Griefed/ServerPackCreator",
-      "byehi98/okish-morphe-patches"
     ]
   },
   {
@@ -271,6 +259,17 @@
     "color": "#64748B",
     "topRepositories": [
       "tabzlock/0tube"
+    ]
+  },
+  {
+    "name": "Kotlin",
+    "count": 3,
+    "totalStars": 3,
+    "color": "#A97BFF",
+    "topRepositories": [
+      "Griefed/ServerPackCreator",
+      "lingyicute/repoPackage",
+      "byehi98/okish-morphe-patches"
     ]
   },
   {
@@ -296,15 +295,15 @@
   },
   {
     "name": "Lua",
-    "count": 6,
+    "count": 5,
     "totalStars": 1,
     "color": "#000080",
     "topRepositories": [
+      "cru-sh/wow1.14",
+      "Snez112/delta_force_lua",
       "shastenm/nvim",
       "bstuike/kenshi",
-      "lebron/BigWigs",
-      "cru-sh/wow1.14",
-      "Snez112/delta_force_lua"
+      "YCaTGameRT/CaT_VoxeLibre_Tools"
     ]
   },
   {
@@ -319,31 +318,21 @@
     ]
   },
   {
-    "name": "Batchfile",
-    "count": 2,
-    "totalStars": 1,
-    "color": "#64748B",
-    "topRepositories": [
-      "zcxt-public/zcxt-updates",
-      "andry81/contools"
-    ]
-  },
-  {
-    "name": "Nix",
-    "count": 1,
-    "totalStars": 1,
-    "color": "#7E7EFF",
-    "topRepositories": [
-      "techknowlogick/tklk-flake"
-    ]
-  },
-  {
     "name": "Smarty",
     "count": 1,
     "totalStars": 1,
     "color": "#64748B",
     "topRepositories": [
       "vquie/act_runner-helm"
+    ]
+  },
+  {
+    "name": "Batchfile",
+    "count": 1,
+    "totalStars": 1,
+    "color": "#64748B",
+    "topRepositories": [
+      "andry81/contools"
     ]
   },
   {
@@ -365,15 +354,6 @@
     ]
   },
   {
-    "name": "Apex",
-    "count": 1,
-    "totalStars": 0,
-    "color": "#64748B",
-    "topRepositories": [
-      "Alch3myOS/vendor_gms"
-    ]
-  },
-  {
     "name": "R",
     "count": 1,
     "totalStars": 0,
@@ -383,21 +363,30 @@
     ]
   },
   {
+    "name": "TSQL",
+    "count": 1,
+    "totalStars": 0,
+    "color": "#64748B",
+    "topRepositories": [
+      "vianandaMegaria/source"
+    ]
+  },
+  {
+    "name": "Astro",
+    "count": 1,
+    "totalStars": 0,
+    "color": "#64748B",
+    "topRepositories": [
+      "honeok/hlog"
+    ]
+  },
+  {
     "name": "PHP",
     "count": 1,
     "totalStars": 0,
     "color": "#4F5D95",
     "topRepositories": [
-      "mrsokol491/gitproject"
-    ]
-  },
-  {
-    "name": "Standard ML",
-    "count": 1,
-    "totalStars": 0,
-    "color": "#64748B",
-    "topRepositories": [
-      "zcxt-public/controls"
+      "pckeeper11/My-Project2"
     ]
   },
   {

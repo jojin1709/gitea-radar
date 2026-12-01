@@ -3,8 +3,8 @@
     "id": "other",
     "name": "Other",
     "description": "Uncategorized and emerging open-source software",
-    "count": 259,
-    "totalStars": 861,
+    "count": 263,
+    "totalStars": 865,
     "iconName": "Folder",
     "topRepositories": [
       "gitea/gitea-mcp",
@@ -18,15 +18,15 @@
     "id": "cybersecurity",
     "name": "Cybersecurity",
     "description": "Security testing, exploit tools, cryptography, threat analysis, and pentesting",
-    "count": 45,
+    "count": 43,
     "totalStars": 57,
     "iconName": "Shield",
     "topRepositories": [
       "DuarteSantos/openGym",
-      "loki-s3c/ctf-casefiles",
-      "CyberShell/hostfiles",
+      "MrEchoFi/BannerGrapV2",
       "jc-denton/OPSEC-OSINT-Tools",
-      "dadidang/zinc"
+      "dadidang/zinc",
+      "VernonG/FiveM-External-Cheat"
     ]
   },
   {
@@ -40,8 +40,8 @@
       "nazdridoy/ngpt",
       "zaccesss/dotfiles",
       "zaccesss/phaemos",
-      "Quincunx33/Uncensored-llm",
-      "Nidhal/GameMind-Agent"
+      "BodyKit/SkriptGG",
+      "Quincunx33/Uncensored-llm"
     ]
   },
   {
@@ -63,7 +63,7 @@
     "id": "web",
     "name": "Web",
     "description": "Frontend frameworks, fullstack web apps, web components, and WASM",
-    "count": 22,
+    "count": 21,
     "totalStars": 78,
     "iconName": "Globe",
     "topRepositories": [
@@ -71,7 +71,7 @@
       "lunny/tango",
       "nettleweb/nettleweb",
       "WebPlay/client",
-      "zaccesss/melophos"
+      "zaccesss/zacess"
     ]
   },
   {
@@ -83,17 +83,17 @@
     "iconName": "Bot",
     "topRepositories": [
       "jonasfranz/staletea",
-      "Griefed/ServerPackCreator",
+      "BodyKit/SkriptGG",
       "visorhost/ai-chat-monetization-dataset-v1",
-      "its-theo/NukeCord",
-      "VernonG/FiveM-External-Cheat"
+      "Griefed/ServerPackCreator",
+      "its-theo/NukeCord"
     ]
   },
   {
     "id": "infrastructure",
     "name": "Infrastructure",
     "description": "Cloud systems, orchestration, distributed systems, servers, and clustering",
-    "count": 14,
+    "count": 16,
     "totalStars": 164,
     "iconName": "Server",
     "topRepositories": [
@@ -108,7 +108,7 @@
     "id": "devops",
     "name": "DevOps",
     "description": "Continuous integration, delivery pipelines, monitoring, and container tooling",
-    "count": 11,
+    "count": 13,
     "totalStars": 462,
     "iconName": "Workflow",
     "topRepositories": [
@@ -123,30 +123,30 @@
     "id": "games",
     "name": "Games",
     "description": "Game development, game engines, graphics, shaders, and interactive entertainment",
-    "count": 10,
+    "count": 11,
     "totalStars": 11,
     "iconName": "Gamepad2",
     "topRepositories": [
       "nettleweb/nettleweb",
       "zaccesss/.profile",
+      "MrTREX/lineage2ts",
       "ShutUpYouSlut/Inter-Forky",
-      "dadidang/zinc",
-      "pckiller2016/ponytail"
+      "dadidang/zinc"
     ]
   },
   {
-    "id": "developer-tools",
-    "name": "Developer Tools",
-    "description": "Compilers, linters, debuggers, SDKs, formatters, and IDE utilities",
-    "count": 7,
-    "totalStars": 67,
-    "iconName": "Wrench",
+    "id": "networking",
+    "name": "Networking",
+    "description": "Proxies, VPN, WireGuard, P2P protocols, HTTP proxies, and socket servers",
+    "count": 8,
+    "totalStars": 4,
+    "iconName": "Network",
     "topRepositories": [
-      "gitea/go-sdk",
-      "gitea/sdk.js",
-      "gitea/go-org",
-      "zaccesss/dotfiles",
-      "hexmos/FreeDevTools"
+      "MrEchoFi/BannerGrapV2",
+      "MrTREX/lineage2ts",
+      "visorhost/ai-chat-monetization-dataset-v1",
+      "ShutUpYouSlut/Inter-Forky",
+      "PublicAffairs/openai-github-copilot"
     ]
   },
   {
@@ -158,25 +158,25 @@
     "iconName": "Database",
     "topRepositories": [
       "xorm/xorm",
-      "zaccesss/melophos",
       "zaccesss/phaemos",
-      "undefinedx96/mernix",
+      "zaccesss/melophos",
+      "MrTREX/lineage2ts",
       "serpdotai/bark-with-voice-clone"
     ]
   },
   {
-    "id": "networking",
-    "name": "Networking",
-    "description": "Proxies, VPN, WireGuard, P2P protocols, HTTP proxies, and socket servers",
+    "id": "developer-tools",
+    "name": "Developer Tools",
+    "description": "Compilers, linters, debuggers, SDKs, formatters, and IDE utilities",
     "count": 6,
-    "totalStars": 4,
-    "iconName": "Network",
+    "totalStars": 67,
+    "iconName": "Wrench",
     "topRepositories": [
-      "visorhost/ai-chat-monetization-dataset-v1",
-      "ShutUpYouSlut/Inter-Forky",
-      "PublicAffairs/openai-github-copilot",
-      "palmcoasty/bunkerweb",
-      "rammiah/caddy"
+      "gitea/go-sdk",
+      "gitea/sdk.js",
+      "zaccesss/dotfiles",
+      "hexmos/FreeDevTools",
+      "pckiller2016/ponytail"
     ]
   },
   {
@@ -188,24 +188,10 @@
     "iconName": "GraduationCap",
     "topRepositories": [
       "gitea/awesome-gitea",
-      "loki-s3c/ctf-casefiles",
-      "zaccesss/melophos",
       "zaccesss/zacess",
-      "zaccesss/phaemos"
-    ]
-  },
-  {
-    "id": "self-hosted",
-    "name": "Self-hosted",
-    "description": "Homelab software, private cloud, home servers, and personal productivity services",
-    "count": 4,
-    "totalStars": 43,
-    "iconName": "Home",
-    "topRepositories": [
-      "DuarteSantos/openGym",
-      "Woxels/woxie-homelab-kuberneties",
-      "paoloronco/OrbitPage",
-      "zaccesss/melophos"
+      "zaccesss/phaemos",
+      "zaccesss/melophos",
+      "bensams/671"
     ]
   },
   {
@@ -219,6 +205,19 @@
       "gitnex/GitNex",
       "ab-smith/ciso-assistant-community",
       "Missou/ciso-assistant-community"
+    ]
+  },
+  {
+    "id": "self-hosted",
+    "name": "Self-hosted",
+    "description": "Homelab software, private cloud, home servers, and personal productivity services",
+    "count": 3,
+    "totalStars": 43,
+    "iconName": "Home",
+    "topRepositories": [
+      "DuarteSantos/openGym",
+      "zaccesss/melophos",
+      "paoloronco/OrbitPage"
     ]
   },
   {

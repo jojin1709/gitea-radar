@@ -3,8 +3,8 @@
     "id": "other",
     "name": "Other",
     "description": "Uncategorized and emerging open-source software",
-    "count": 263,
-    "totalStars": 865,
+    "count": 269,
+    "totalStars": 864,
     "iconName": "Folder",
     "topRepositories": [
       "gitea/gitea-mcp",
@@ -33,23 +33,23 @@
     "id": "ai",
     "name": "AI",
     "description": "Artificial intelligence, LLMs, neural networks, and generative models",
-    "count": 28,
+    "count": 26,
     "totalStars": 22,
     "iconName": "Sparkles",
     "topRepositories": [
       "nazdridoy/ngpt",
-      "zaccesss/dotfiles",
       "zaccesss/phaemos",
-      "BodyKit/SkriptGG",
-      "Quincunx33/Uncensored-llm"
+      "zaccesss/dotfiles",
+      "Nidhal/GameMind-Agent",
+      "BodyKit/SkriptGG"
     ]
   },
   {
     "id": "cli",
     "name": "CLI",
     "description": "Command-line tools, terminal utilities, shell scripts, and TUI apps",
-    "count": 24,
-    "totalStars": 490,
+    "count": 25,
+    "totalStars": 491,
     "iconName": "Terminal",
     "topRepositories": [
       "gitea/tea",
@@ -64,7 +64,7 @@
     "name": "Web",
     "description": "Frontend frameworks, fullstack web apps, web components, and WASM",
     "count": 21,
-    "totalStars": 78,
+    "totalStars": 79,
     "iconName": "Globe",
     "topRepositories": [
       "DuarteSantos/openGym",
@@ -79,12 +79,12 @@
     "name": "Automation",
     "description": "Bots, task runners, workflow engines, scrapers, and event handlers",
     "count": 18,
-    "totalStars": 28,
+    "totalStars": 29,
     "iconName": "Bot",
     "topRepositories": [
       "jonasfranz/staletea",
+      "starosta/BM2Excel",
       "BodyKit/SkriptGG",
-      "visorhost/ai-chat-monetization-dataset-v1",
       "Griefed/ServerPackCreator",
       "its-theo/NukeCord"
     ]
@@ -93,7 +93,7 @@
     "id": "infrastructure",
     "name": "Infrastructure",
     "description": "Cloud systems, orchestration, distributed systems, servers, and clustering",
-    "count": 16,
+    "count": 15,
     "totalStars": 164,
     "iconName": "Server",
     "topRepositories": [
@@ -108,7 +108,7 @@
     "id": "devops",
     "name": "DevOps",
     "description": "Continuous integration, delivery pipelines, monitoring, and container tooling",
-    "count": 13,
+    "count": 12,
     "totalStars": 462,
     "iconName": "Workflow",
     "topRepositories": [
@@ -123,60 +123,60 @@
     "id": "games",
     "name": "Games",
     "description": "Game development, game engines, graphics, shaders, and interactive entertainment",
-    "count": 11,
+    "count": 10,
     "totalStars": 11,
     "iconName": "Gamepad2",
     "topRepositories": [
       "nettleweb/nettleweb",
       "zaccesss/.profile",
-      "MrTREX/lineage2ts",
       "ShutUpYouSlut/Inter-Forky",
-      "dadidang/zinc"
-    ]
-  },
-  {
-    "id": "networking",
-    "name": "Networking",
-    "description": "Proxies, VPN, WireGuard, P2P protocols, HTTP proxies, and socket servers",
-    "count": 8,
-    "totalStars": 4,
-    "iconName": "Network",
-    "topRepositories": [
-      "MrEchoFi/BannerGrapV2",
-      "MrTREX/lineage2ts",
-      "visorhost/ai-chat-monetization-dataset-v1",
-      "ShutUpYouSlut/Inter-Forky",
-      "PublicAffairs/openai-github-copilot"
-    ]
-  },
-  {
-    "id": "databases",
-    "name": "Databases",
-    "description": "Relational databases, NoSQL, ORM, key-value stores, and caching layers",
-    "count": 7,
-    "totalStars": 417,
-    "iconName": "Database",
-    "topRepositories": [
-      "xorm/xorm",
-      "zaccesss/phaemos",
-      "zaccesss/melophos",
-      "MrTREX/lineage2ts",
-      "serpdotai/bark-with-voice-clone"
+      "dadidang/zinc",
+      "pckiller2016/ponytail"
     ]
   },
   {
     "id": "developer-tools",
     "name": "Developer Tools",
     "description": "Compilers, linters, debuggers, SDKs, formatters, and IDE utilities",
-    "count": 6,
+    "count": 7,
     "totalStars": 67,
     "iconName": "Wrench",
     "topRepositories": [
       "gitea/go-sdk",
       "gitea/sdk.js",
       "zaccesss/dotfiles",
-      "hexmos/FreeDevTools",
-      "pckiller2016/ponytail"
+      "gitea/go-org",
+      "hexmos/FreeDevTools"
+    ]
+  },
+  {
+    "id": "databases",
+    "name": "Databases",
+    "description": "Relational databases, NoSQL, ORM, key-value stores, and caching layers",
+    "count": 6,
+    "totalStars": 417,
+    "iconName": "Database",
+    "topRepositories": [
+      "xorm/xorm",
+      "zaccesss/melophos",
+      "zaccesss/phaemos",
+      "serpdotai/bark-with-voice-clone",
+      "Falcon/Falcon.StoredProcedureRunner"
+    ]
+  },
+  {
+    "id": "networking",
+    "name": "Networking",
+    "description": "Proxies, VPN, WireGuard, P2P protocols, HTTP proxies, and socket servers",
+    "count": 6,
+    "totalStars": 4,
+    "iconName": "Network",
+    "topRepositories": [
+      "MrEchoFi/BannerGrapV2",
+      "ShutUpYouSlut/Inter-Forky",
+      "PublicAffairs/openai-github-copilot",
+      "palmcoasty/bunkerweb",
+      "rammiah/caddy"
     ]
   },
   {
@@ -189,8 +189,8 @@
     "topRepositories": [
       "gitea/awesome-gitea",
       "zaccesss/zacess",
-      "zaccesss/phaemos",
       "zaccesss/melophos",
+      "zaccesss/phaemos",
       "bensams/671"
     ]
   },
@@ -198,11 +198,12 @@
     "id": "mobile",
     "name": "Mobile",
     "description": "iOS, Android, React Native, Flutter, and cross-platform mobile apps",
-    "count": 3,
+    "count": 4,
     "totalStars": 57,
     "iconName": "Smartphone",
     "topRepositories": [
       "gitnex/GitNex",
+      "abhijeetbafna/debloat-os",
       "ab-smith/ciso-assistant-community",
       "Missou/ciso-assistant-community"
     ]
@@ -211,11 +212,12 @@
     "id": "self-hosted",
     "name": "Self-hosted",
     "description": "Homelab software, private cloud, home servers, and personal productivity services",
-    "count": 3,
+    "count": 4,
     "totalStars": 43,
     "iconName": "Home",
     "topRepositories": [
       "DuarteSantos/openGym",
+      "MoneroTalks/PrivateRail",
       "zaccesss/melophos",
       "paoloronco/OrbitPage"
     ]

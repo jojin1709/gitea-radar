@@ -3,8 +3,8 @@
     "id": "other",
     "name": "Other",
     "description": "Uncategorized and emerging open-source software",
-    "count": 269,
-    "totalStars": 864,
+    "count": 259,
+    "totalStars": 868,
     "iconName": "Folder",
     "topRepositories": [
       "gitea/gitea-mcp",
@@ -18,12 +18,12 @@
     "id": "cybersecurity",
     "name": "Cybersecurity",
     "description": "Security testing, exploit tools, cryptography, threat analysis, and pentesting",
-    "count": 43,
+    "count": 44,
     "totalStars": 57,
     "iconName": "Shield",
     "topRepositories": [
       "DuarteSantos/openGym",
-      "MrEchoFi/BannerGrapV2",
+      "CyberShell/hostfiles",
       "jc-denton/OPSEC-OSINT-Tools",
       "dadidang/zinc",
       "VernonG/FiveM-External-Cheat"
@@ -38,17 +38,17 @@
     "iconName": "Sparkles",
     "topRepositories": [
       "nazdridoy/ngpt",
+      "nodecode/nodecode",
       "zaccesss/phaemos",
       "zaccesss/dotfiles",
-      "Nidhal/GameMind-Agent",
-      "BodyKit/SkriptGG"
+      "PublicAffairs/openai-github-copilot"
     ]
   },
   {
     "id": "cli",
     "name": "CLI",
     "description": "Command-line tools, terminal utilities, shell scripts, and TUI apps",
-    "count": 25,
+    "count": 26,
     "totalStars": 491,
     "iconName": "Terminal",
     "topRepositories": [
@@ -64,7 +64,7 @@
     "name": "Web",
     "description": "Frontend frameworks, fullstack web apps, web components, and WASM",
     "count": 21,
-    "totalStars": 79,
+    "totalStars": 78,
     "iconName": "Globe",
     "topRepositories": [
       "DuarteSantos/openGym",
@@ -78,30 +78,30 @@
     "id": "automation",
     "name": "Automation",
     "description": "Bots, task runners, workflow engines, scrapers, and event handlers",
-    "count": 18,
-    "totalStars": 29,
+    "count": 17,
+    "totalStars": 28,
     "iconName": "Bot",
     "topRepositories": [
       "jonasfranz/staletea",
-      "starosta/BM2Excel",
-      "BodyKit/SkriptGG",
       "Griefed/ServerPackCreator",
-      "its-theo/NukeCord"
+      "its-theo/NukeCord",
+      "VernonG/FiveM-External-Cheat",
+      "BodyKit/SkriptGG"
     ]
   },
   {
     "id": "infrastructure",
     "name": "Infrastructure",
     "description": "Cloud systems, orchestration, distributed systems, servers, and clustering",
-    "count": 15,
-    "totalStars": 164,
+    "count": 16,
+    "totalStars": 165,
     "iconName": "Server",
     "topRepositories": [
       "gitea/helm-gitea",
       "goftp/server",
       "gitea/helm-actions",
       "goftp/ftpd",
-      "zaccesss/melophos"
+      "starclimber/TinyMCServer"
     ]
   },
   {
@@ -135,33 +135,33 @@
     ]
   },
   {
+    "id": "databases",
+    "name": "Databases",
+    "description": "Relational databases, NoSQL, ORM, key-value stores, and caching layers",
+    "count": 7,
+    "totalStars": 417,
+    "iconName": "Database",
+    "topRepositories": [
+      "xorm/xorm",
+      "zaccesss/phaemos",
+      "zaccesss/melophos",
+      "undefinedx96/mernix",
+      "serpdotai/bark-with-voice-clone"
+    ]
+  },
+  {
     "id": "developer-tools",
     "name": "Developer Tools",
     "description": "Compilers, linters, debuggers, SDKs, formatters, and IDE utilities",
-    "count": 7,
+    "count": 6,
     "totalStars": 67,
     "iconName": "Wrench",
     "topRepositories": [
       "gitea/go-sdk",
       "gitea/sdk.js",
       "zaccesss/dotfiles",
-      "gitea/go-org",
-      "hexmos/FreeDevTools"
-    ]
-  },
-  {
-    "id": "databases",
-    "name": "Databases",
-    "description": "Relational databases, NoSQL, ORM, key-value stores, and caching layers",
-    "count": 6,
-    "totalStars": 417,
-    "iconName": "Database",
-    "topRepositories": [
-      "xorm/xorm",
-      "zaccesss/melophos",
-      "zaccesss/phaemos",
-      "serpdotai/bark-with-voice-clone",
-      "Falcon/Falcon.StoredProcedureRunner"
+      "hexmos/FreeDevTools",
+      "pckiller2016/ponytail"
     ]
   },
   {
@@ -172,10 +172,10 @@
     "totalStars": 4,
     "iconName": "Network",
     "topRepositories": [
-      "MrEchoFi/BannerGrapV2",
       "ShutUpYouSlut/Inter-Forky",
       "PublicAffairs/openai-github-copilot",
       "palmcoasty/bunkerweb",
+      "MrEchoFi/BannerGrapV2",
       "rammiah/caddy"
     ]
   },
@@ -189,8 +189,8 @@
     "topRepositories": [
       "gitea/awesome-gitea",
       "zaccesss/zacess",
-      "zaccesss/melophos",
       "zaccesss/phaemos",
+      "zaccesss/melophos",
       "bensams/671"
     ]
   },
@@ -199,11 +199,11 @@
     "name": "Mobile",
     "description": "iOS, Android, React Native, Flutter, and cross-platform mobile apps",
     "count": 4,
-    "totalStars": 57,
+    "totalStars": 58,
     "iconName": "Smartphone",
     "topRepositories": [
       "gitnex/GitNex",
-      "abhijeetbafna/debloat-os",
+      "starclimber/TinyMCServer",
       "ab-smith/ciso-assistant-community",
       "Missou/ciso-assistant-community"
     ]
@@ -218,8 +218,8 @@
     "topRepositories": [
       "DuarteSantos/openGym",
       "MoneroTalks/PrivateRail",
-      "zaccesss/melophos",
-      "paoloronco/OrbitPage"
+      "paoloronco/OrbitPage",
+      "zaccesss/melophos"
     ]
   },
   {

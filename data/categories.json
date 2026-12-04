@@ -3,8 +3,8 @@
     "id": "other",
     "name": "Other",
     "description": "Uncategorized and emerging open-source software",
-    "count": 259,
-    "totalStars": 868,
+    "count": 280,
+    "totalStars": 876,
     "iconName": "Folder",
     "topRepositories": [
       "gitea/gitea-mcp",
@@ -18,45 +18,45 @@
     "id": "cybersecurity",
     "name": "Cybersecurity",
     "description": "Security testing, exploit tools, cryptography, threat analysis, and pentesting",
-    "count": 44,
+    "count": 45,
     "totalStars": 57,
     "iconName": "Shield",
     "topRepositories": [
       "DuarteSantos/openGym",
       "CyberShell/hostfiles",
+      "kamalin/HCTR2",
       "jc-denton/OPSEC-OSINT-Tools",
-      "dadidang/zinc",
-      "VernonG/FiveM-External-Cheat"
+      "dadidang/zinc"
     ]
   },
   {
     "id": "ai",
     "name": "AI",
     "description": "Artificial intelligence, LLMs, neural networks, and generative models",
-    "count": 26,
+    "count": 25,
     "totalStars": 22,
     "iconName": "Sparkles",
     "topRepositories": [
       "nazdridoy/ngpt",
-      "nodecode/nodecode",
       "zaccesss/phaemos",
       "zaccesss/dotfiles",
-      "PublicAffairs/openai-github-copilot"
+      "PublicAffairs/openai-github-copilot",
+      "serpdotai/bark-with-voice-clone"
     ]
   },
   {
     "id": "cli",
     "name": "CLI",
     "description": "Command-line tools, terminal utilities, shell scripts, and TUI apps",
-    "count": 26,
+    "count": 25,
     "totalStars": 491,
     "iconName": "Terminal",
     "topRepositories": [
       "gitea/tea",
       "gitea/cli",
       "Oringo-Client/Oringo-Client",
-      "Cheeto-Client/Cheeto-Client",
-      "Pizza-Client/Pizza-Client"
+      "Pizza-Client/Pizza-Client",
+      "Cheeto-Client/Cheeto-Client"
     ]
   },
   {
@@ -71,22 +71,22 @@
       "lunny/tango",
       "nettleweb/nettleweb",
       "WebPlay/client",
-      "zaccesss/zacess"
+      "siebly/hyperliquid-api-runtime-examples"
     ]
   },
   {
     "id": "automation",
     "name": "Automation",
     "description": "Bots, task runners, workflow engines, scrapers, and event handlers",
-    "count": 17,
+    "count": 18,
     "totalStars": 28,
     "iconName": "Bot",
     "topRepositories": [
       "jonasfranz/staletea",
       "Griefed/ServerPackCreator",
+      "fusigi0930/invisox",
       "its-theo/NukeCord",
-      "VernonG/FiveM-External-Cheat",
-      "BodyKit/SkriptGG"
+      "VernonG/FiveM-External-Cheat"
     ]
   },
   {
@@ -94,21 +94,21 @@
     "name": "Infrastructure",
     "description": "Cloud systems, orchestration, distributed systems, servers, and clustering",
     "count": 16,
-    "totalStars": 165,
+    "totalStars": 164,
     "iconName": "Server",
     "topRepositories": [
       "gitea/helm-gitea",
       "goftp/server",
       "gitea/helm-actions",
       "goftp/ftpd",
-      "starclimber/TinyMCServer"
+      "siebly/hyperliquid-api-runtime-examples"
     ]
   },
   {
     "id": "devops",
     "name": "DevOps",
     "description": "Continuous integration, delivery pipelines, monitoring, and container tooling",
-    "count": 12,
+    "count": 13,
     "totalStars": 462,
     "iconName": "Workflow",
     "topRepositories": [
@@ -135,18 +135,18 @@
     ]
   },
   {
-    "id": "databases",
-    "name": "Databases",
-    "description": "Relational databases, NoSQL, ORM, key-value stores, and caching layers",
+    "id": "education",
+    "name": "Education",
+    "description": "Learning materials, cheat sheets, tutorials, book examples, and roadmaps",
     "count": 7,
-    "totalStars": 417,
-    "iconName": "Database",
+    "totalStars": 242,
+    "iconName": "GraduationCap",
     "topRepositories": [
-      "xorm/xorm",
+      "gitea/awesome-gitea",
+      "kamalin/HCTR2",
+      "zaccesss/zacess",
       "zaccesss/phaemos",
-      "zaccesss/melophos",
-      "undefinedx96/mernix",
-      "serpdotai/bark-with-voice-clone"
+      "zaccesss/melophos"
     ]
   },
   {
@@ -165,6 +165,21 @@
     ]
   },
   {
+    "id": "databases",
+    "name": "Databases",
+    "description": "Relational databases, NoSQL, ORM, key-value stores, and caching layers",
+    "count": 6,
+    "totalStars": 417,
+    "iconName": "Database",
+    "topRepositories": [
+      "xorm/xorm",
+      "zaccesss/phaemos",
+      "zaccesss/melophos",
+      "serpdotai/bark-with-voice-clone",
+      "Falcon/Falcon.StoredProcedureRunner"
+    ]
+  },
+  {
     "id": "networking",
     "name": "Networking",
     "description": "Proxies, VPN, WireGuard, P2P protocols, HTTP proxies, and socket servers",
@@ -180,30 +195,14 @@
     ]
   },
   {
-    "id": "education",
-    "name": "Education",
-    "description": "Learning materials, cheat sheets, tutorials, book examples, and roadmaps",
-    "count": 6,
-    "totalStars": 242,
-    "iconName": "GraduationCap",
-    "topRepositories": [
-      "gitea/awesome-gitea",
-      "zaccesss/zacess",
-      "zaccesss/phaemos",
-      "zaccesss/melophos",
-      "bensams/671"
-    ]
-  },
-  {
     "id": "mobile",
     "name": "Mobile",
     "description": "iOS, Android, React Native, Flutter, and cross-platform mobile apps",
-    "count": 4,
-    "totalStars": 58,
+    "count": 3,
+    "totalStars": 57,
     "iconName": "Smartphone",
     "topRepositories": [
       "gitnex/GitNex",
-      "starclimber/TinyMCServer",
       "ab-smith/ciso-assistant-community",
       "Missou/ciso-assistant-community"
     ]
@@ -212,14 +211,13 @@
     "id": "self-hosted",
     "name": "Self-hosted",
     "description": "Homelab software, private cloud, home servers, and personal productivity services",
-    "count": 4,
+    "count": 3,
     "totalStars": 43,
     "iconName": "Home",
     "topRepositories": [
       "DuarteSantos/openGym",
-      "MoneroTalks/PrivateRail",
-      "paoloronco/OrbitPage",
-      "zaccesss/melophos"
+      "zaccesss/melophos",
+      "paoloronco/OrbitPage"
     ]
   },
   {

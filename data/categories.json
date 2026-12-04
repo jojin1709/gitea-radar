@@ -3,8 +3,8 @@
     "id": "other",
     "name": "Other",
     "description": "Uncategorized and emerging open-source software",
-    "count": 280,
-    "totalStars": 876,
+    "count": 267,
+    "totalStars": 877,
     "iconName": "Folder",
     "topRepositories": [
       "gitea/gitea-mcp",
@@ -18,37 +18,37 @@
     "id": "cybersecurity",
     "name": "Cybersecurity",
     "description": "Security testing, exploit tools, cryptography, threat analysis, and pentesting",
-    "count": 45,
+    "count": 43,
     "totalStars": 57,
     "iconName": "Shield",
     "topRepositories": [
       "DuarteSantos/openGym",
-      "CyberShell/hostfiles",
-      "kamalin/HCTR2",
+      "loki-s3c/ctf-casefiles",
       "jc-denton/OPSEC-OSINT-Tools",
-      "dadidang/zinc"
+      "dadidang/zinc",
+      "VernonG/FiveM-External-Cheat"
     ]
   },
   {
     "id": "ai",
     "name": "AI",
     "description": "Artificial intelligence, LLMs, neural networks, and generative models",
-    "count": 25,
+    "count": 23,
     "totalStars": 22,
     "iconName": "Sparkles",
     "topRepositories": [
       "nazdridoy/ngpt",
-      "zaccesss/phaemos",
-      "zaccesss/dotfiles",
       "PublicAffairs/openai-github-copilot",
-      "serpdotai/bark-with-voice-clone"
+      "serpdotai/bark-with-voice-clone",
+      "serpdotai/ChatGPT-Plugins",
+      "pckiller2016/ponytail"
     ]
   },
   {
     "id": "cli",
     "name": "CLI",
     "description": "Command-line tools, terminal utilities, shell scripts, and TUI apps",
-    "count": 25,
+    "count": 23,
     "totalStars": 491,
     "iconName": "Terminal",
     "topRepositories": [
@@ -63,7 +63,7 @@
     "id": "web",
     "name": "Web",
     "description": "Frontend frameworks, fullstack web apps, web components, and WASM",
-    "count": 21,
+    "count": 20,
     "totalStars": 78,
     "iconName": "Globe",
     "topRepositories": [
@@ -71,29 +71,29 @@
       "lunny/tango",
       "nettleweb/nettleweb",
       "WebPlay/client",
-      "siebly/hyperliquid-api-runtime-examples"
+      "siebly/binance-api-node-examples"
     ]
   },
   {
     "id": "automation",
     "name": "Automation",
     "description": "Bots, task runners, workflow engines, scrapers, and event handlers",
-    "count": 18,
+    "count": 17,
     "totalStars": 28,
     "iconName": "Bot",
     "topRepositories": [
       "jonasfranz/staletea",
       "Griefed/ServerPackCreator",
-      "fusigi0930/invisox",
       "its-theo/NukeCord",
-      "VernonG/FiveM-External-Cheat"
+      "VernonG/FiveM-External-Cheat",
+      "willylands/FiveM-External-Cheat"
     ]
   },
   {
     "id": "infrastructure",
     "name": "Infrastructure",
     "description": "Cloud systems, orchestration, distributed systems, servers, and clustering",
-    "count": 16,
+    "count": 15,
     "totalStars": 164,
     "iconName": "Server",
     "topRepositories": [
@@ -108,7 +108,7 @@
     "id": "devops",
     "name": "DevOps",
     "description": "Continuous integration, delivery pipelines, monitoring, and container tooling",
-    "count": 13,
+    "count": 10,
     "totalStars": 462,
     "iconName": "Workflow",
     "topRepositories": [
@@ -123,75 +123,74 @@
     "id": "games",
     "name": "Games",
     "description": "Game development, game engines, graphics, shaders, and interactive entertainment",
-    "count": 10,
-    "totalStars": 11,
+    "count": 9,
+    "totalStars": 9,
     "iconName": "Gamepad2",
     "topRepositories": [
       "nettleweb/nettleweb",
-      "zaccesss/.profile",
       "ShutUpYouSlut/Inter-Forky",
       "dadidang/zinc",
-      "pckiller2016/ponytail"
-    ]
-  },
-  {
-    "id": "education",
-    "name": "Education",
-    "description": "Learning materials, cheat sheets, tutorials, book examples, and roadmaps",
-    "count": 7,
-    "totalStars": 242,
-    "iconName": "GraduationCap",
-    "topRepositories": [
-      "gitea/awesome-gitea",
-      "kamalin/HCTR2",
-      "zaccesss/zacess",
-      "zaccesss/phaemos",
-      "zaccesss/melophos"
-    ]
-  },
-  {
-    "id": "developer-tools",
-    "name": "Developer Tools",
-    "description": "Compilers, linters, debuggers, SDKs, formatters, and IDE utilities",
-    "count": 6,
-    "totalStars": 67,
-    "iconName": "Wrench",
-    "topRepositories": [
-      "gitea/go-sdk",
-      "gitea/sdk.js",
-      "zaccesss/dotfiles",
-      "hexmos/FreeDevTools",
-      "pckiller2016/ponytail"
-    ]
-  },
-  {
-    "id": "databases",
-    "name": "Databases",
-    "description": "Relational databases, NoSQL, ORM, key-value stores, and caching layers",
-    "count": 6,
-    "totalStars": 417,
-    "iconName": "Database",
-    "topRepositories": [
-      "xorm/xorm",
-      "zaccesss/phaemos",
-      "zaccesss/melophos",
-      "serpdotai/bark-with-voice-clone",
-      "Falcon/Falcon.StoredProcedureRunner"
+      "pckiller2016/ponytail",
+      "FlowMagic/redENGINE-FiveM"
     ]
   },
   {
     "id": "networking",
     "name": "Networking",
     "description": "Proxies, VPN, WireGuard, P2P protocols, HTTP proxies, and socket servers",
-    "count": 6,
+    "count": 7,
     "totalStars": 4,
     "iconName": "Network",
     "topRepositories": [
+      "siebly/binance-api-node-examples",
       "ShutUpYouSlut/Inter-Forky",
       "PublicAffairs/openai-github-copilot",
       "palmcoasty/bunkerweb",
-      "MrEchoFi/BannerGrapV2",
-      "rammiah/caddy"
+      "MrEchoFi/BannerGrapV2"
+    ]
+  },
+  {
+    "id": "developer-tools",
+    "name": "Developer Tools",
+    "description": "Compilers, linters, debuggers, SDKs, formatters, and IDE utilities",
+    "count": 5,
+    "totalStars": 67,
+    "iconName": "Wrench",
+    "topRepositories": [
+      "gitea/go-sdk",
+      "gitea/sdk.js",
+      "hexmos/FreeDevTools",
+      "pckiller2016/ponytail",
+      "rubayet123/rea"
+    ]
+  },
+  {
+    "id": "databases",
+    "name": "Databases",
+    "description": "Relational databases, NoSQL, ORM, key-value stores, and caching layers",
+    "count": 5,
+    "totalStars": 417,
+    "iconName": "Database",
+    "topRepositories": [
+      "xorm/xorm",
+      "undefinedx96/mernix",
+      "serpdotai/bark-with-voice-clone",
+      "Falcon/Falcon.StoredProcedureRunner",
+      "mmattklaus/go-jwt-demo"
+    ]
+  },
+  {
+    "id": "education",
+    "name": "Education",
+    "description": "Learning materials, cheat sheets, tutorials, book examples, and roadmaps",
+    "count": 4,
+    "totalStars": 242,
+    "iconName": "GraduationCap",
+    "topRepositories": [
+      "gitea/awesome-gitea",
+      "loki-s3c/ctf-casefiles",
+      "TheoMcCabe/awesome-gitea",
+      "bensams/671"
     ]
   },
   {
@@ -211,12 +210,11 @@
     "id": "self-hosted",
     "name": "Self-hosted",
     "description": "Homelab software, private cloud, home servers, and personal productivity services",
-    "count": 3,
+    "count": 2,
     "totalStars": 43,
     "iconName": "Home",
     "topRepositories": [
       "DuarteSantos/openGym",
-      "zaccesss/melophos",
       "paoloronco/OrbitPage"
     ]
   },
@@ -224,11 +222,9 @@
     "id": "machine-learning",
     "name": "Machine Learning",
     "description": "Statistical learning, data science, training pipelines, and inference engines",
-    "count": 1,
+    "count": 0,
     "totalStars": 0,
     "iconName": "Cpu",
-    "topRepositories": [
-      "zaccesss/phaemos"
-    ]
+    "topRepositories": []
   }
 ]

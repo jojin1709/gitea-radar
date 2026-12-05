@@ -4,7 +4,7 @@
     "name": "Other",
     "description": "Uncategorized and emerging open-source software",
     "count": 258,
-    "totalStars": 870,
+    "totalStars": 875,
     "iconName": "Folder",
     "topRepositories": [
       "gitea/gitea-mcp",
@@ -18,37 +18,22 @@
     "id": "cybersecurity",
     "name": "Cybersecurity",
     "description": "Security testing, exploit tools, cryptography, threat analysis, and pentesting",
-    "count": 44,
+    "count": 43,
     "totalStars": 57,
     "iconName": "Shield",
     "topRepositories": [
       "DuarteSantos/openGym",
-      "CyberShell/hostfiles",
-      "loki-s3c/ctf-casefiles",
       "jc-denton/OPSEC-OSINT-Tools",
-      "dadidang/zinc"
-    ]
-  },
-  {
-    "id": "ai",
-    "name": "AI",
-    "description": "Artificial intelligence, LLMs, neural networks, and generative models",
-    "count": 25,
-    "totalStars": 22,
-    "iconName": "Sparkles",
-    "topRepositories": [
-      "nazdridoy/ngpt",
-      "zaccesss/phaemos",
-      "zaccesss/dotfiles",
-      "PublicAffairs/openai-github-copilot",
-      "serpdotai/bark-with-voice-clone"
+      "dadidang/zinc",
+      "VernonG/FiveM-External-Cheat",
+      "willylands/FiveM-External-Cheat"
     ]
   },
   {
     "id": "cli",
     "name": "CLI",
     "description": "Command-line tools, terminal utilities, shell scripts, and TUI apps",
-    "count": 24,
+    "count": 23,
     "totalStars": 492,
     "iconName": "Terminal",
     "topRepositories": [
@@ -60,18 +45,33 @@
     ]
   },
   {
+    "id": "ai",
+    "name": "AI",
+    "description": "Artificial intelligence, LLMs, neural networks, and generative models",
+    "count": 22,
+    "totalStars": 21,
+    "iconName": "Sparkles",
+    "topRepositories": [
+      "nazdridoy/ngpt",
+      "PublicAffairs/openai-github-copilot",
+      "serpdotai/bark-with-voice-clone",
+      "serpdotai/ChatGPT-Plugins",
+      "pckiller2016/ponytail"
+    ]
+  },
+  {
     "id": "web",
     "name": "Web",
     "description": "Frontend frameworks, fullstack web apps, web components, and WASM",
-    "count": 22,
-    "totalStars": 78,
+    "count": 20,
+    "totalStars": 77,
     "iconName": "Globe",
     "topRepositories": [
       "DuarteSantos/openGym",
       "lunny/tango",
       "nettleweb/nettleweb",
       "WebPlay/client",
-      "zaccesss/zacess"
+      "undefinedx96/mernix"
     ]
   },
   {
@@ -93,7 +93,7 @@
     "id": "infrastructure",
     "name": "Infrastructure",
     "description": "Cloud systems, orchestration, distributed systems, servers, and clustering",
-    "count": 16,
+    "count": 15,
     "totalStars": 164,
     "iconName": "Server",
     "topRepositories": [
@@ -101,14 +101,14 @@
       "goftp/server",
       "gitea/helm-actions",
       "goftp/ftpd",
-      "zaccesss/melophos"
+      "starclimber/TinyMCServer"
     ]
   },
   {
     "id": "devops",
     "name": "DevOps",
     "description": "Continuous integration, delivery pipelines, monitoring, and container tooling",
-    "count": 12,
+    "count": 10,
     "totalStars": 463,
     "iconName": "Workflow",
     "topRepositories": [
@@ -124,11 +124,11 @@
     "name": "Games",
     "description": "Game development, game engines, graphics, shaders, and interactive entertainment",
     "count": 10,
-    "totalStars": 11,
+    "totalStars": 9,
     "iconName": "Gamepad2",
     "topRepositories": [
       "nettleweb/nettleweb",
-      "zaccesss/.profile",
+      "kaan38/NexoraMenu",
       "ShutUpYouSlut/Inter-Forky",
       "dadidang/zinc",
       "pckiller2016/ponytail"
@@ -150,59 +150,60 @@
     ]
   },
   {
-    "id": "education",
-    "name": "Education",
-    "description": "Learning materials, cheat sheets, tutorials, book examples, and roadmaps",
-    "count": 7,
-    "totalStars": 242,
-    "iconName": "GraduationCap",
-    "topRepositories": [
-      "gitea/awesome-gitea",
-      "zaccesss/zacess",
-      "zaccesss/phaemos",
-      "zaccesss/melophos",
-      "loki-s3c/ctf-casefiles"
-    ]
-  },
-  {
     "id": "developer-tools",
     "name": "Developer Tools",
     "description": "Compilers, linters, debuggers, SDKs, formatters, and IDE utilities",
-    "count": 6,
+    "count": 5,
     "totalStars": 67,
     "iconName": "Wrench",
     "topRepositories": [
       "gitea/go-sdk",
       "gitea/sdk.js",
-      "zaccesss/dotfiles",
       "hexmos/FreeDevTools",
-      "pckiller2016/ponytail"
+      "pckiller2016/ponytail",
+      "rubayet123/rea"
     ]
   },
   {
     "id": "databases",
     "name": "Databases",
     "description": "Relational databases, NoSQL, ORM, key-value stores, and caching layers",
-    "count": 6,
+    "count": 5,
     "totalStars": 417,
     "iconName": "Database",
     "topRepositories": [
       "xorm/xorm",
-      "zaccesss/phaemos",
-      "zaccesss/melophos",
+      "undefinedx96/mernix",
       "serpdotai/bark-with-voice-clone",
-      "Falcon/Falcon.StoredProcedureRunner"
+      "Falcon/Falcon.StoredProcedureRunner",
+      "mmattklaus/go-jwt-demo"
+    ]
+  },
+  {
+    "id": "education",
+    "name": "Education",
+    "description": "Learning materials, cheat sheets, tutorials, book examples, and roadmaps",
+    "count": 5,
+    "totalStars": 242,
+    "iconName": "GraduationCap",
+    "topRepositories": [
+      "gitea/awesome-gitea",
+      "shsatpracticetest/paperless-ng",
+      "TheoMcCabe/awesome-gitea",
+      "bensams/671",
+      "loki-s3c/ctf-casefiles"
     ]
   },
   {
     "id": "mobile",
     "name": "Mobile",
     "description": "iOS, Android, React Native, Flutter, and cross-platform mobile apps",
-    "count": 3,
-    "totalStars": 57,
+    "count": 4,
+    "totalStars": 58,
     "iconName": "Smartphone",
     "topRepositories": [
       "gitnex/GitNex",
+      "starclimber/TinyMCServer",
       "ab-smith/ciso-assistant-community",
       "Missou/ciso-assistant-community"
     ]
@@ -211,12 +212,11 @@
     "id": "self-hosted",
     "name": "Self-hosted",
     "description": "Homelab software, private cloud, home servers, and personal productivity services",
-    "count": 3,
+    "count": 2,
     "totalStars": 43,
     "iconName": "Home",
     "topRepositories": [
       "DuarteSantos/openGym",
-      "zaccesss/melophos",
       "paoloronco/OrbitPage"
     ]
   },
@@ -228,7 +228,7 @@
     "totalStars": 0,
     "iconName": "Cpu",
     "topRepositories": [
-      "zaccesss/phaemos"
+      "shsatpracticetest/paperless-ng"
     ]
   }
 ]

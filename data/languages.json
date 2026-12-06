@@ -1,8 +1,8 @@
 [
   {
     "name": "Go",
-    "count": 63,
-    "totalStars": 1545,
+    "count": 59,
+    "totalStars": 1544,
     "color": "#00ADD8",
     "topRepositories": [
       "xorm/xorm",
@@ -27,7 +27,7 @@
   },
   {
     "name": "Java",
-    "count": 17,
+    "count": 18,
     "totalStars": 181,
     "color": "#B07219",
     "topRepositories": [
@@ -40,7 +40,7 @@
   },
   {
     "name": "JavaScript",
-    "count": 33,
+    "count": 35,
     "totalStars": 118,
     "color": "#F1E05A",
     "topRepositories": [
@@ -64,20 +64,20 @@
   },
   {
     "name": "C++",
-    "count": 13,
-    "totalStars": 67,
+    "count": 11,
+    "totalStars": 69,
     "color": "#F34B7D",
     "topRepositories": [
       "akouzoukos/apotris",
       "JerryALT/iw3sp_mod",
       "sasko.usinov/orbitiny-desktop",
-      "mfduar8766/Learn_CPP",
-      "ktheticdev/lab2_ARRAY"
+      "kaos/engine",
+      "mfduar8766/Learn_CPP"
     ]
   },
   {
     "name": "TypeScript",
-    "count": 20,
+    "count": 21,
     "totalStars": 62,
     "color": "#3178C6",
     "topRepositories": [
@@ -90,41 +90,41 @@
   },
   {
     "name": "C#",
-    "count": 11,
-    "totalStars": 51,
+    "count": 12,
+    "totalStars": 53,
     "color": "#64748B",
     "topRepositories": [
       "BladeMight/Mahou",
       "Eldesan/wotlk-windows-launcher",
-      "kaan38/NexoraMenu-Android",
-      "kaan38/NexoraMenu",
-      "Demtakeniri/Rune-Walkers"
+      "aHuddini/UniPlaySong",
+      "Demtakeniri/Rune-Walkers",
+      "kaan38/NexoraMenu-Android"
     ]
   },
   {
     "name": "HTML",
-    "count": 14,
-    "totalStars": 34,
+    "count": 16,
+    "totalStars": 35,
     "color": "#E34C26",
     "topRepositories": [
       "gitea/theme",
       "gitea/website",
       "xorm/website2",
-      "firavoyage/blogging",
-      "a-petrov/glavy-youtube"
+      "agent-skills/agent-skills",
+      "thebenmeadows/tbm"
     ]
   },
   {
     "name": "Python",
-    "count": 31,
-    "totalStars": 30,
+    "count": 37,
+    "totalStars": 32,
     "color": "#3572A5",
     "topRepositories": [
       "yige/github2gitea",
       "MyEMS/MyEMS",
       "vsnits/Phibrajry",
       "nazdridoy/ngpt",
-      "localhomie/trade-os"
+      "HafiziRuslan/MMDVM-LastHeard"
     ]
   },
   {
@@ -139,15 +139,15 @@
   },
   {
     "name": "Shell",
-    "count": 11,
-    "totalStars": 25,
+    "count": 14,
+    "totalStars": 26,
     "color": "#89E051",
     "topRepositories": [
       "QYG2297248353/appstore-1panel",
       "gitea/test-openldap",
-      "vestnik-zla/studentov-na-svo",
-      "xraynode/xray-node",
-      "Gtajisan/Action-Recovery-Builder"
+      "mcereda/oam",
+      "zaccesss/dotfiles",
+      "DAEMON-404/NixDaemon"
     ]
   },
   {
@@ -196,36 +196,39 @@
     ]
   },
   {
-    "name": "CSS",
-    "count": 3,
-    "totalStars": 11,
-    "color": "#563D7C",
-    "topRepositories": [
-      "goftp/ftpd",
-      "scorpp13/hypr-void",
-      "pooneyy/1Panel-Appstore"
-    ]
-  },
-  {
     "name": "Vue",
-    "count": 3,
-    "totalStars": 11,
+    "count": 4,
+    "totalStars": 13,
     "color": "#41B883",
     "topRepositories": [
       "gerazo/eltelive",
       "sapk/explore-webapp",
-      "WebPlay/client"
+      "WebPlay/client",
+      "qiqius/2077"
+    ]
+  },
+  {
+    "name": "CSS",
+    "count": 4,
+    "totalStars": 11,
+    "color": "#563D7C",
+    "topRepositories": [
+      "goftp/ftpd",
+      "pooneyy/1Panel-Appstore",
+      "DAEMON-404/daemon-sec-lotl",
+      "scorpp13/hypr-void"
     ]
   },
   {
     "name": "Rust",
-    "count": 4,
+    "count": 5,
     "totalStars": 7,
     "color": "#DEA584",
     "topRepositories": [
       "pipelight/pipelight",
       "Goubayu_WuTeng/Turtle-WOW-BENILLA",
       "woolster2020/vc",
+      "zaccesss/zacess",
       "alexandercoop/aoc_2026"
     ]
   },
@@ -250,17 +253,6 @@
     ]
   },
   {
-    "name": "Kotlin",
-    "count": 3,
-    "totalStars": 4,
-    "color": "#A97BFF",
-    "topRepositories": [
-      "lingyicute/repoPackage",
-      "starclimber/TinyMCServer",
-      "Griefed/ServerPackCreator"
-    ]
-  },
-  {
     "name": "Crystal",
     "count": 1,
     "totalStars": 4,
@@ -278,6 +270,16 @@
       "sean.akers/proxmox-packer-ubuntu_server_24_04_docker",
       "sean.akers/proxmox-packer-ubuntu_server_24_04_gitea_runner",
       "sean.akers/proxmox-packer-ubuntu_server_24_04_podman"
+    ]
+  },
+  {
+    "name": "Kotlin",
+    "count": 2,
+    "totalStars": 3,
+    "color": "#A97BFF",
+    "topRepositories": [
+      "lingyicute/repoPackage",
+      "Griefed/ServerPackCreator"
     ]
   },
   {
@@ -324,12 +326,12 @@
     ]
   },
   {
-    "name": "templ",
+    "name": "Nix",
     "count": 1,
     "totalStars": 1,
-    "color": "#64748B",
+    "color": "#7E7EFF",
     "topRepositories": [
-      "magicedy/scoop-bucket-m"
+      "techknowlogick/tklk-flake"
     ]
   },
   {
@@ -379,21 +381,30 @@
     ]
   },
   {
-    "name": "TeX",
+    "name": "Puppet",
     "count": 1,
     "totalStars": 0,
     "color": "#64748B",
     "topRepositories": [
-      "0x61nas/resume"
+      "sctvmounting/puppet-tv-mount-planner"
     ]
   },
   {
-    "name": "Emacs Lisp",
+    "name": "Clojure",
     "count": 1,
     "totalStars": 0,
     "color": "#64748B",
     "topRepositories": [
-      "wesitos/spacemacs.d"
+      "sctvmounting/clojure-tv-mount-planner"
+    ]
+  },
+  {
+    "name": "Haskell",
+    "count": 1,
+    "totalStars": 0,
+    "color": "#5E5086",
+    "topRepositories": [
+      "sctvmounting/haskell-tv-mount-planner"
     ]
   },
   {

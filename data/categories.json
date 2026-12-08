@@ -3,8 +3,8 @@
     "id": "other",
     "name": "Other",
     "description": "Uncategorized and emerging open-source software",
-    "count": 266,
-    "totalStars": 873,
+    "count": 268,
+    "totalStars": 869,
     "iconName": "Folder",
     "topRepositories": [
       "gitea/gitea-mcp",
@@ -18,30 +18,30 @@
     "id": "cybersecurity",
     "name": "Cybersecurity",
     "description": "Security testing, exploit tools, cryptography, threat analysis, and pentesting",
-    "count": 46,
+    "count": 45,
     "totalStars": 57,
     "iconName": "Shield",
     "topRepositories": [
       "DuarteSantos/openGym",
-      "cp-api-mirror/wl",
-      "CyberShell/hostfiles",
       "loki-s3c/ctf-casefiles",
-      "nodecode/nodecode-java"
+      "cp-api-mirror/wl",
+      "nodecode/nodecode-java",
+      "jc-denton/OPSEC-OSINT-Tools"
     ]
   },
   {
     "id": "ai",
     "name": "AI",
     "description": "Artificial intelligence, LLMs, neural networks, and generative models",
-    "count": 24,
+    "count": 25,
     "totalStars": 21,
     "iconName": "Sparkles",
     "topRepositories": [
       "nazdridoy/ngpt",
-      "zaccesss/phaemos",
       "zaccesss/dotfiles",
-      "PublicAffairs/openai-github-copilot",
-      "serpdotai/bark-with-voice-clone"
+      "zaccesss/phaemos",
+      "10224530/GUST",
+      "PublicAffairs/openai-github-copilot"
     ]
   },
   {
@@ -71,7 +71,7 @@
       "lunny/tango",
       "nettleweb/nettleweb",
       "WebPlay/client",
-      "zaccesss/phaemos"
+      "zaccesss/zacess"
     ]
   },
   {
@@ -101,7 +101,7 @@
       "goftp/server",
       "gitea/helm-actions",
       "goftp/ftpd",
-      "Griefed/ServerPackCreator"
+      "zaccesss/melophos"
     ]
   },
   {
@@ -109,7 +109,7 @@
     "name": "DevOps",
     "description": "Continuous integration, delivery pipelines, monitoring, and container tooling",
     "count": 13,
-    "totalStars": 463,
+    "totalStars": 464,
     "iconName": "Workflow",
     "topRepositories": [
       "gitea/runner",
@@ -135,18 +135,18 @@
     ]
   },
   {
-    "id": "developer-tools",
-    "name": "Developer Tools",
-    "description": "Compilers, linters, debuggers, SDKs, formatters, and IDE utilities",
+    "id": "databases",
+    "name": "Databases",
+    "description": "Relational databases, NoSQL, ORM, key-value stores, and caching layers",
     "count": 7,
-    "totalStars": 67,
-    "iconName": "Wrench",
+    "totalStars": 417,
+    "iconName": "Database",
     "topRepositories": [
-      "gitea/go-sdk",
-      "gitea/sdk.js",
-      "zaccesss/dotfiles",
-      "AuberyLis/FillyFill",
-      "hexmos/FreeDevTools"
+      "xorm/xorm",
+      "zaccesss/melophos",
+      "zaccesss/phaemos",
+      "undefinedx96/mernix",
+      "serpdotai/bark-with-voice-clone"
     ]
   },
   {
@@ -157,7 +157,7 @@
     "totalStars": 4,
     "iconName": "Network",
     "topRepositories": [
-      "siebly/binance-api-node-examples",
+      "10224530/GUST",
       "ShutUpYouSlut/Inter-Forky",
       "PublicAffairs/openai-github-copilot",
       "palmcoasty/bunkerweb",
@@ -174,24 +174,38 @@
     "topRepositories": [
       "gitea/awesome-gitea",
       "loki-s3c/ctf-casefiles",
-      "zaccesss/phaemos",
       "zaccesss/zacess",
-      "zaccesss/melophos"
+      "zaccesss/melophos",
+      "zaccesss/phaemos"
     ]
   },
   {
-    "id": "databases",
-    "name": "Databases",
-    "description": "Relational databases, NoSQL, ORM, key-value stores, and caching layers",
+    "id": "developer-tools",
+    "name": "Developer Tools",
+    "description": "Compilers, linters, debuggers, SDKs, formatters, and IDE utilities",
     "count": 6,
-    "totalStars": 417,
-    "iconName": "Database",
+    "totalStars": 67,
+    "iconName": "Wrench",
     "topRepositories": [
-      "xorm/xorm",
-      "zaccesss/phaemos",
+      "gitea/go-sdk",
+      "gitea/sdk.js",
+      "zaccesss/dotfiles",
+      "hexmos/FreeDevTools",
+      "pckiller2016/ponytail"
+    ]
+  },
+  {
+    "id": "self-hosted",
+    "name": "Self-hosted",
+    "description": "Homelab software, private cloud, home servers, and personal productivity services",
+    "count": 4,
+    "totalStars": 43,
+    "iconName": "Home",
+    "topRepositories": [
+      "DuarteSantos/openGym",
+      "paoloronco/OrbitPage",
       "zaccesss/melophos",
-      "serpdotai/bark-with-voice-clone",
-      "Falcon/Falcon.StoredProcedureRunner"
+      "10224530/GUST"
     ]
   },
   {
@@ -205,19 +219,6 @@
       "gitnex/GitNex",
       "ab-smith/ciso-assistant-community",
       "Missou/ciso-assistant-community"
-    ]
-  },
-  {
-    "id": "self-hosted",
-    "name": "Self-hosted",
-    "description": "Homelab software, private cloud, home servers, and personal productivity services",
-    "count": 3,
-    "totalStars": 42,
-    "iconName": "Home",
-    "topRepositories": [
-      "DuarteSantos/openGym",
-      "niamadoutraore89/mio-music-plugins",
-      "zaccesss/melophos"
     ]
   },
   {

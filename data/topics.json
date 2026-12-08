@@ -14,7 +14,7 @@
   {
     "name": "gitea",
     "count": 15,
-    "totalStars": 709,
+    "totalStars": 710,
     "topRepositories": [
       "gitea/tea",
       "gitea/gitea-mcp",
@@ -232,11 +232,11 @@
     "count": 9,
     "totalStars": 5,
     "topRepositories": [
-      "loki-s3c/ctf-casefiles",
       "thisago/safeWriting",
       "palmcoasty/bunkerweb",
       "portellam2/lockdown.sh",
-      "ab-smith/ciso-assistant-community"
+      "ab-smith/ciso-assistant-community",
+      "DUR/firewarden"
     ]
   },
   {
@@ -253,14 +253,14 @@
   },
   {
     "name": "cli",
-    "count": 6,
+    "count": 7,
     "totalStars": 319,
     "topRepositories": [
       "gitea/tea",
       "gitea/cli",
       "jolheiser/sip",
-      "MrEchoFi/BannerGrapV2",
-      "DUR/firewarden"
+      "CatIsNotFound/Tiny.cpp",
+      "MrEchoFi/BannerGrapV2"
     ]
   },
   {
@@ -312,27 +312,15 @@
     ]
   },
   {
-    "name": "docker",
-    "count": 6,
-    "totalStars": 45,
-    "topRepositories": [
-      "DuarteSantos/openGym",
-      "zaccesss/melophos",
-      "zaccesss/phaemos",
-      "Griefed/ServerPackCreator",
-      "palmcoasty/bunkerweb"
-    ]
-  },
-  {
     "name": "exploit",
     "count": 6,
     "totalStars": 0,
     "topRepositories": [
-      "loki-s3c/ctf-casefiles",
       "K3ysTr0K3R/CVE-2017-7921-EXPLOIT",
       "K3ysTr0K3R/CVE-2017-9841-EXPLOIT",
       "K3ysTr0K3R/CVE-2017-8225-EXPLOIT",
-      "bensams/671"
+      "bensams/671",
+      "loki-s3c/ctf-casefiles"
     ]
   },
   {
@@ -348,20 +336,9 @@
     ]
   },
   {
-    "name": "git",
-    "count": 4,
-    "totalStars": 204,
-    "topRepositories": [
-      "gitea/gitea-mcp",
-      "gitnex/GitNex",
-      "gitea/cli",
-      "zaccesss/dotfiles"
-    ]
-  },
-  {
     "name": "mcp",
     "count": 4,
-    "totalStars": 116,
+    "totalStars": 117,
     "topRepositories": [
       "gitea/gitea-mcp",
       "ab-smith/ciso-assistant-community",
@@ -392,6 +369,17 @@
     ]
   },
   {
+    "name": "docker",
+    "count": 4,
+    "totalStars": 45,
+    "topRepositories": [
+      "DuarteSantos/openGym",
+      "Griefed/ServerPackCreator",
+      "palmcoasty/bunkerweb",
+      "MrEchoFi/BannerGrapV2"
+    ]
+  },
+  {
     "name": "privacy",
     "count": 4,
     "totalStars": 45,
@@ -400,17 +388,6 @@
       "thisago/safeWriting",
       "ab-smith/ciso-assistant-community",
       "rammiah/caddy"
-    ]
-  },
-  {
-    "name": "javascript",
-    "count": 4,
-    "totalStars": 3,
-    "topRepositories": [
-      "siebly/binance-api-v1-path-checker",
-      "thisago/safeWriting",
-      "thisago/gm_api",
-      "caiqing/juice-shop"
     ]
   },
   {
@@ -440,8 +417,8 @@
     "count": 4,
     "totalStars": 0,
     "topRepositories": [
-      "loki-s3c/ctf-casefiles",
       "MrEchoFi/BannerGrapV2",
+      "loki-s3c/ctf-casefiles",
       "caiqing/juice-shop",
       "rubayet123/rea"
     ]
@@ -455,6 +432,16 @@
       "K3ysTr0K3R/CVE-2017-9841-EXPLOIT",
       "K3ysTr0K3R/CVE-2017-8225-EXPLOIT",
       "K3ysTr0K3R/CVE-2018-9995-EXPLOIT"
+    ]
+  },
+  {
+    "name": "git",
+    "count": 3,
+    "totalStars": 205,
+    "topRepositories": [
+      "gitea/gitea-mcp",
+      "gitnex/GitNex",
+      "gitea/cli"
     ]
   },
   {
@@ -475,56 +462,6 @@
       "Oringo-Client/Oringo-Client-Supporter",
       "Pizza-Client/Pizza-Client-Supporter",
       "FunnyMap-Extras/FunnyMap-Extras"
-    ]
-  },
-  {
-    "name": "nodejs",
-    "count": 3,
-    "totalStars": 44,
-    "topRepositories": [
-      "DuarteSantos/openGym",
-      "siebly/binance-api-v1-path-checker",
-      "WebPlay/server"
-    ]
-  },
-  {
-    "name": "react",
-    "count": 3,
-    "totalStars": 43,
-    "topRepositories": [
-      "DuarteSantos/openGym",
-      "undefinedx96/mernix",
-      "ToolAnchor/websitegeek-seo-suite-tools"
-    ]
-  },
-  {
-    "name": "self-hosted",
-    "count": 3,
-    "totalStars": 42,
-    "topRepositories": [
-      "DuarteSantos/openGym",
-      "zaccesss/melophos",
-      "10224530/GUST"
-    ]
-  },
-  {
-    "name": "python",
-    "count": 3,
-    "totalStars": 4,
-    "topRepositories": [
-      "zaccesss/.profile",
-      "its-theo/NukeCord",
-      "grokmeme/gpt4free"
-    ]
-  },
-  {
-    "name": "proxy",
-    "count": 3,
-    "totalStars": 3,
-    "topRepositories": [
-      "10224530/GUST",
-      "ShutUpYouSlut/Inter-Forky",
-      "PublicAffairs/openai-github-copilot"
     ]
   },
   {
@@ -578,6 +515,16 @@
     ]
   },
   {
+    "name": "javascript",
+    "count": 3,
+    "totalStars": 3,
+    "topRepositories": [
+      "thisago/safeWriting",
+      "thisago/gm_api",
+      "caiqing/juice-shop"
+    ]
+  },
+  {
     "name": "automation",
     "count": 3,
     "totalStars": 2,
@@ -608,43 +555,23 @@
     ]
   },
   {
-    "name": "linux",
-    "count": 3,
-    "totalStars": 1,
-    "topRepositories": [
-      "zaccesss/dotfiles",
-      "portellam2/lockdown.sh",
-      "MrEchoFi/BannerGrapV2"
-    ]
-  },
-  {
-    "name": "accessibility",
+    "name": "agent-skills",
     "count": 3,
     "totalStars": 0,
     "topRepositories": [
-      "zaccesss/zacess",
-      "zaccesss/melophos",
-      "zaccesss/dotfiles"
+      "Kakato/lyric-video-skills",
+      "pckiller2016/ponytail",
+      "rubayet123/rea"
     ]
   },
   {
-    "name": "rust",
+    "name": "claude-code",
     "count": 3,
     "totalStars": 0,
     "topRepositories": [
-      "zaccesss/zacess",
-      "zaccesss/melophos",
-      "zaccesss/phaemos"
-    ]
-  },
-  {
-    "name": "unblocker",
-    "count": 3,
-    "totalStars": 0,
-    "topRepositories": [
-      "10224530/GUST",
-      "ShutUpYouSlut/Inter-Forky",
-      "bensams/671"
+      "Kakato/lyric-video-skills",
+      "pckiller2016/ponytail",
+      "rubayet123/rea"
     ]
   },
   {
@@ -664,15 +591,6 @@
     "topRepositories": [
       "xorm/xorm",
       "mmattklaus/go-jwt-demo"
-    ]
-  },
-  {
-    "name": "postgresql",
-    "count": 2,
-    "totalStars": 413,
-    "topRepositories": [
-      "xorm/xorm",
-      "zaccesss/phaemos"
     ]
   },
   {
@@ -712,12 +630,84 @@
     ]
   },
   {
+    "name": "nodejs",
+    "count": 2,
+    "totalStars": 44,
+    "topRepositories": [
+      "DuarteSantos/openGym",
+      "WebPlay/server"
+    ]
+  },
+  {
     "name": "windows",
     "count": 2,
     "totalStars": 43,
     "topRepositories": [
       "BladeMight/Mahou",
-      "zaccesss/dotfiles"
+      "magicedy/Scoop"
+    ]
+  },
+  {
+    "name": "winapi",
+    "count": 2,
+    "totalStars": 43,
+    "topRepositories": [
+      "BladeMight/Mahou",
+      "MrDrone-ru/Mahou_ney"
+    ]
+  },
+  {
+    "name": "keyboard-layout",
+    "count": 2,
+    "totalStars": 43,
+    "topRepositories": [
+      "BladeMight/Mahou",
+      "MrDrone-ru/Mahou_ney"
+    ]
+  },
+  {
+    "name": "snippets",
+    "count": 2,
+    "totalStars": 43,
+    "topRepositories": [
+      "BladeMight/Mahou",
+      "MrDrone-ru/Mahou_ney"
+    ]
+  },
+  {
+    "name": "auto-switching",
+    "count": 2,
+    "totalStars": 43,
+    "topRepositories": [
+      "BladeMight/Mahou",
+      "MrDrone-ru/Mahou_ney"
+    ]
+  },
+  {
+    "name": "hooks",
+    "count": 2,
+    "totalStars": 43,
+    "topRepositories": [
+      "BladeMight/Mahou",
+      "MrDrone-ru/Mahou_ney"
+    ]
+  },
+  {
+    "name": "dot-net",
+    "count": 2,
+    "totalStars": 43,
+    "topRepositories": [
+      "BladeMight/Mahou",
+      "MrDrone-ru/Mahou_ney"
+    ]
+  },
+  {
+    "name": "react",
+    "count": 2,
+    "totalStars": 43,
+    "topRepositories": [
+      "DuarteSantos/openGym",
+      "ToolAnchor/websitegeek-seo-suite-tools"
     ]
   },
   {
@@ -763,15 +753,6 @@
     "topRepositories": [
       "nettleweb/nettleweb",
       "ShutUpYouSlut/Inter-Forky"
-    ]
-  },
-  {
-    "name": "html",
-    "count": 2,
-    "totalStars": 6,
-    "topRepositories": [
-      "nettleweb/nettleweb",
-      "10224530/GUST"
     ]
   },
   {
@@ -847,21 +828,12 @@
     ]
   },
   {
-    "name": "rest-api",
+    "name": "proxy",
     "count": 2,
-    "totalStars": 2,
+    "totalStars": 3,
     "topRepositories": [
-      "undefinedx96/mernix",
-      "WebPlay/server"
-    ]
-  },
-  {
-    "name": "dotnet",
-    "count": 2,
-    "totalStars": 2,
-    "topRepositories": [
-      "kaan38/NexoraMenu",
-      "Falcon/Falcon.StoredProcedureRunner"
+      "ShutUpYouSlut/Inter-Forky",
+      "PublicAffairs/openai-github-copilot"
     ]
   },
   {
@@ -883,6 +855,15 @@
     ]
   },
   {
+    "name": "python",
+    "count": 2,
+    "totalStars": 2,
+    "topRepositories": [
+      "its-theo/NukeCord",
+      "grokmeme/gpt4free"
+    ]
+  },
+  {
     "name": "exploits",
     "count": 2,
     "totalStars": 2,
@@ -892,30 +873,12 @@
     ]
   },
   {
-    "name": "bash",
+    "name": "scoop",
     "count": 2,
     "totalStars": 1,
     "topRepositories": [
-      "zaccesss/dotfiles",
-      "portellam2/lockdown.sh"
-    ]
-  },
-  {
-    "name": "search",
-    "count": 2,
-    "totalStars": 1,
-    "topRepositories": [
-      "shsatpracticetest/paperless-ng",
-      "dadidang/zinc"
-    ]
-  },
-  {
-    "name": "usdt-flash-service",
-    "count": 2,
-    "totalStars": 1,
-    "topRepositories": [
-      "Fyramnid/Flash-USDT-Sender-Tool-Review-Demostration-Web-Online",
-      "TroyDen/Flash-BTC-USDT-ETH-SOL"
+      "magicedy/scoop-bucket-m",
+      "magicedy/Scoop"
     ]
   },
   {
@@ -934,6 +897,15 @@
     "topRepositories": [
       "palmcoasty/bunkerweb",
       "rammiah/caddy"
+    ]
+  },
+  {
+    "name": "linux",
+    "count": 2,
+    "totalStars": 1,
+    "topRepositories": [
+      "portellam2/lockdown.sh",
+      "MrEchoFi/BannerGrapV2"
     ]
   },
   {
@@ -1081,142 +1053,16 @@
     ]
   },
   {
-    "name": "education",
+    "name": "unblocker",
     "count": 2,
     "totalStars": 0,
     "topRepositories": [
-      "loki-s3c/ctf-casefiles",
-      "zaccesss/zacess"
-    ]
-  },
-  {
-    "name": "ocr",
-    "count": 2,
-    "totalStars": 0,
-    "topRepositories": [
-      "zaccesss/zacess",
-      "shsatpracticetest/paperless-ng"
-    ]
-  },
-  {
-    "name": "webassembly",
-    "count": 2,
-    "totalStars": 0,
-    "topRepositories": [
-      "zaccesss/zacess",
-      "zaccesss/melophos"
-    ]
-  },
-  {
-    "name": "esp32",
-    "count": 2,
-    "totalStars": 0,
-    "topRepositories": [
-      "zaccesss/melophos",
-      "zaccesss/phaemos"
-    ]
-  },
-  {
-    "name": "fastapi",
-    "count": 2,
-    "totalStars": 0,
-    "topRepositories": [
-      "zaccesss/melophos",
-      "zaccesss/phaemos"
-    ]
-  },
-  {
-    "name": "kicad",
-    "count": 2,
-    "totalStars": 0,
-    "topRepositories": [
-      "zaccesss/melophos",
-      "zaccesss/phaemos"
-    ]
-  },
-  {
-    "name": "open-hardware",
-    "count": 2,
-    "totalStars": 0,
-    "topRepositories": [
-      "zaccesss/melophos",
-      "zaccesss/phaemos"
-    ]
-  },
-  {
-    "name": "typescript",
-    "count": 2,
-    "totalStars": 0,
-    "topRepositories": [
-      "zaccesss/melophos",
-      "undefinedx96/mernix"
-    ]
-  },
-  {
-    "name": "machine-learning",
-    "count": 2,
-    "totalStars": 0,
-    "topRepositories": [
-      "zaccesss/phaemos",
-      "shsatpracticetest/paperless-ng"
-    ]
-  },
-  {
-    "name": "proxies",
-    "count": 2,
-    "totalStars": 0,
-    "topRepositories": [
-      "10224530/GUST",
-      "ShutUpYouSlut/Inter-Forky"
-    ]
-  },
-  {
-    "name": "school",
-    "count": 2,
-    "totalStars": 0,
-    "topRepositories": [
-      "10224530/GUST",
-      "ShutUpYouSlut/Inter-Forky"
-    ]
-  },
-  {
-    "name": "unblocked",
-    "count": 2,
-    "totalStars": 0,
-    "topRepositories": [
-      "10224530/GUST",
-      "ShutUpYouSlut/Inter-Forky"
-    ]
-  },
-  {
-    "name": "web-proxy",
-    "count": 2,
-    "totalStars": 0,
-    "topRepositories": [
-      "10224530/GUST",
-      "ShutUpYouSlut/Inter-Forky"
-    ]
-  },
-  {
-    "name": "agent-skills",
-    "count": 2,
-    "totalStars": 0,
-    "topRepositories": [
-      "pckiller2016/ponytail",
-      "rubayet123/rea"
+      "ShutUpYouSlut/Inter-Forky",
+      "bensams/671"
     ]
   },
   {
     "name": "ai-agents",
-    "count": 2,
-    "totalStars": 0,
-    "topRepositories": [
-      "pckiller2016/ponytail",
-      "rubayet123/rea"
-    ]
-  },
-  {
-    "name": "claude-code",
     "count": 2,
     "totalStars": 0,
     "topRepositories": [
@@ -1279,6 +1125,14 @@
   },
   {
     "name": "tidb",
+    "count": 1,
+    "totalStars": 413,
+    "topRepositories": [
+      "xorm/xorm"
+    ]
+  },
+  {
+    "name": "postgresql",
     "count": 1,
     "totalStars": 413,
     "topRepositories": [
@@ -1374,31 +1228,7 @@
     ]
   },
   {
-    "name": "winapi",
-    "count": 1,
-    "totalStars": 43,
-    "topRepositories": [
-      "BladeMight/Mahou"
-    ]
-  },
-  {
-    "name": "keyboard-layout",
-    "count": 1,
-    "totalStars": 43,
-    "topRepositories": [
-      "BladeMight/Mahou"
-    ]
-  },
-  {
     "name": "c-sharp",
-    "count": 1,
-    "totalStars": 43,
-    "topRepositories": [
-      "BladeMight/Mahou"
-    ]
-  },
-  {
-    "name": "snippets",
     "count": 1,
     "totalStars": 43,
     "topRepositories": [
@@ -1430,31 +1260,7 @@
     ]
   },
   {
-    "name": "auto-switching",
-    "count": 1,
-    "totalStars": 43,
-    "topRepositories": [
-      "BladeMight/Mahou"
-    ]
-  },
-  {
-    "name": "hooks",
-    "count": 1,
-    "totalStars": 43,
-    "topRepositories": [
-      "BladeMight/Mahou"
-    ]
-  },
-  {
     "name": "shift-pause",
-    "count": 1,
-    "totalStars": 43,
-    "topRepositories": [
-      "BladeMight/Mahou"
-    ]
-  },
-  {
-    "name": "dot-net",
     "count": 1,
     "totalStars": 43,
     "topRepositories": [
@@ -1535,6 +1341,14 @@
   },
   {
     "name": "pwa",
+    "count": 1,
+    "totalStars": 42,
+    "topRepositories": [
+      "DuarteSantos/openGym"
+    ]
+  },
+  {
+    "name": "self-hosted",
     "count": 1,
     "totalStars": 42,
     "topRepositories": [
@@ -1790,6 +1604,14 @@
     ]
   },
   {
+    "name": "html",
+    "count": 1,
+    "totalStars": 6,
+    "topRepositories": [
+      "nettleweb/nettleweb"
+    ]
+  },
+  {
     "name": "html5-games",
     "count": 1,
     "totalStars": 6,
@@ -1931,54 +1753,6 @@
     "totalStars": 3,
     "topRepositories": [
       "gitea/redirects"
-    ]
-  },
-  {
-    "name": "animated",
-    "count": 1,
-    "totalStars": 2,
-    "topRepositories": [
-      "zaccesss/.profile"
-    ]
-  },
-  {
-    "name": "ascii-art",
-    "count": 1,
-    "totalStars": 2,
-    "topRepositories": [
-      "zaccesss/.profile"
-    ]
-  },
-  {
-    "name": "computer-science",
-    "count": 1,
-    "totalStars": 2,
-    "topRepositories": [
-      "zaccesss/.profile"
-    ]
-  },
-  {
-    "name": "electronics-engineering",
-    "count": 1,
-    "totalStars": 2,
-    "topRepositories": [
-      "zaccesss/.profile"
-    ]
-  },
-  {
-    "name": "github-profile-readme",
-    "count": 1,
-    "totalStars": 2,
-    "topRepositories": [
-      "zaccesss/.profile"
-    ]
-  },
-  {
-    "name": "portfolio",
-    "count": 1,
-    "totalStars": 2,
-    "topRepositories": [
-      "zaccesss/.profile"
     ]
   },
   {
@@ -2142,11 +1916,27 @@
     ]
   },
   {
+    "name": "rest-api",
+    "count": 1,
+    "totalStars": 2,
+    "topRepositories": [
+      "WebPlay/server"
+    ]
+  },
+  {
     "name": "backend",
     "count": 1,
     "totalStars": 2,
     "topRepositories": [
       "WebPlay/server"
+    ]
+  },
+  {
+    "name": "dotnet",
+    "count": 1,
+    "totalStars": 2,
+    "topRepositories": [
+      "Falcon/Falcon.StoredProcedureRunner"
     ]
   },
   {
@@ -2206,6 +1996,22 @@
     ]
   },
   {
+    "name": "scoop-apps",
+    "count": 1,
+    "totalStars": 1,
+    "topRepositories": [
+      "magicedy/scoop-bucket-m"
+    ]
+  },
+  {
+    "name": "scoop-bucket",
+    "count": 1,
+    "totalStars": 1,
+    "topRepositories": [
+      "magicedy/scoop-bucket-m"
+    ]
+  },
+  {
     "name": "eaglercraft",
     "count": 1,
     "totalStars": 1,
@@ -2223,6 +2029,14 @@
   },
   {
     "name": "modern",
+    "count": 1,
+    "totalStars": 1,
+    "topRepositories": [
+      "dadidang/zinc"
+    ]
+  },
+  {
+    "name": "search",
     "count": 1,
     "totalStars": 1,
     "topRepositories": [
@@ -2495,6 +2309,14 @@
   },
   {
     "name": "trx-flash",
+    "count": 1,
+    "totalStars": 1,
+    "topRepositories": [
+      "TroyDen/Flash-BTC-USDT-ETH-SOL"
+    ]
+  },
+  {
+    "name": "usdt-flash-service",
     "count": 1,
     "totalStars": 1,
     "topRepositories": [
@@ -3070,6 +2892,14 @@
     ]
   },
   {
+    "name": "bash",
+    "count": 1,
+    "totalStars": 1,
+    "topRepositories": [
+      "portellam2/lockdown.sh"
+    ]
+  },
+  {
     "name": "script",
     "count": 1,
     "totalStars": 1,
@@ -3310,27 +3140,99 @@
     ]
   },
   {
-    "name": "cryptopals",
+    "name": "input-history",
     "count": 1,
     "totalStars": 0,
     "topRepositories": [
-      "loki-s3c/ctf-casefiles"
+      "MrDrone-ru/Mahou_ney"
     ]
   },
   {
-    "name": "pwn",
+    "name": "mahouney",
     "count": 1,
     "totalStars": 0,
     "topRepositories": [
-      "loki-s3c/ctf-casefiles"
+      "MrDrone-ru/Mahou_ney"
     ]
   },
   {
-    "name": "writeup",
+    "name": "60fps",
     "count": 1,
     "totalStars": 0,
     "topRepositories": [
-      "loki-s3c/ctf-casefiles"
+      "Kakato/lyric-video-skills"
+    ]
+  },
+  {
+    "name": "antigravity",
+    "count": 1,
+    "totalStars": 0,
+    "topRepositories": [
+      "Kakato/lyric-video-skills"
+    ]
+  },
+  {
+    "name": "lyric-video",
+    "count": 1,
+    "totalStars": 0,
+    "topRepositories": [
+      "Kakato/lyric-video-skills"
+    ]
+  },
+  {
+    "name": "motion-graphics",
+    "count": 1,
+    "totalStars": 0,
+    "topRepositories": [
+      "Kakato/lyric-video-skills"
+    ]
+  },
+  {
+    "name": "webgl2",
+    "count": 1,
+    "totalStars": 0,
+    "topRepositories": [
+      "Kakato/lyric-video-skills"
+    ]
+  },
+  {
+    "name": "whisper",
+    "count": 1,
+    "totalStars": 0,
+    "topRepositories": [
+      "Kakato/lyric-video-skills"
+    ]
+  },
+  {
+    "name": "cplusplus",
+    "count": 1,
+    "totalStars": 0,
+    "topRepositories": [
+      "CatIsNotFound/Tiny.cpp"
+    ]
+  },
+  {
+    "name": "cpp",
+    "count": 1,
+    "totalStars": 0,
+    "topRepositories": [
+      "CatIsNotFound/Tiny.cpp"
+    ]
+  },
+  {
+    "name": "cpp-library",
+    "count": 1,
+    "totalStars": 0,
+    "topRepositories": [
+      "CatIsNotFound/Tiny.cpp"
+    ]
+  },
+  {
+    "name": "tui",
+    "count": 1,
+    "totalStars": 0,
+    "topRepositories": [
+      "CatIsNotFound/Tiny.cpp"
     ]
   },
   {
@@ -3358,211 +3260,11 @@
     ]
   },
   {
-    "name": "assistive-technology",
+    "name": "installer",
     "count": 1,
     "totalStars": 0,
     "topRepositories": [
-      "zaccesss/zacess"
-    ]
-  },
-  {
-    "name": "dyslexia",
-    "count": 1,
-    "totalStars": 0,
-    "topRepositories": [
-      "zaccesss/zacess"
-    ]
-  },
-  {
-    "name": "low-vision",
-    "count": 1,
-    "totalStars": 0,
-    "topRepositories": [
-      "zaccesss/zacess"
-    ]
-  },
-  {
-    "name": "open-source",
-    "count": 1,
-    "totalStars": 0,
-    "topRepositories": [
-      "zaccesss/zacess"
-    ]
-  },
-  {
-    "name": "screen-reader",
-    "count": 1,
-    "totalStars": 0,
-    "topRepositories": [
-      "zaccesss/zacess"
-    ]
-  },
-  {
-    "name": "tauri",
-    "count": 1,
-    "totalStars": 0,
-    "topRepositories": [
-      "zaccesss/zacess"
-    ]
-  },
-  {
-    "name": "text-to-speech",
-    "count": 1,
-    "totalStars": 0,
-    "topRepositories": [
-      "zaccesss/zacess"
-    ]
-  },
-  {
-    "name": "zacess",
-    "count": 1,
-    "totalStars": 0,
-    "topRepositories": [
-      "zaccesss/zacess"
-    ]
-  },
-  {
-    "name": "esp32-s3",
-    "count": 1,
-    "totalStars": 0,
-    "topRepositories": [
-      "zaccesss/melophos"
-    ]
-  },
-  {
-    "name": "guitar",
-    "count": 1,
-    "totalStars": 0,
-    "topRepositories": [
-      "zaccesss/melophos"
-    ]
-  },
-  {
-    "name": "led",
-    "count": 1,
-    "totalStars": 0,
-    "topRepositories": [
-      "zaccesss/melophos"
-    ]
-  },
-  {
-    "name": "midi",
-    "count": 1,
-    "totalStars": 0,
-    "topRepositories": [
-      "zaccesss/melophos"
-    ]
-  },
-  {
-    "name": "music",
-    "count": 1,
-    "totalStars": 0,
-    "topRepositories": [
-      "zaccesss/melophos"
-    ]
-  },
-  {
-    "name": "music-education",
-    "count": 1,
-    "totalStars": 0,
-    "topRepositories": [
-      "zaccesss/melophos"
-    ]
-  },
-  {
-    "name": "piano",
-    "count": 1,
-    "totalStars": 0,
-    "topRepositories": [
-      "zaccesss/melophos"
-    ]
-  },
-  {
-    "name": "platformio",
-    "count": 1,
-    "totalStars": 0,
-    "topRepositories": [
-      "zaccesss/melophos"
-    ]
-  },
-  {
-    "name": "timescaledb",
-    "count": 1,
-    "totalStars": 0,
-    "topRepositories": [
-      "zaccesss/melophos"
-    ]
-  },
-  {
-    "name": "ws2812b",
-    "count": 1,
-    "totalStars": 0,
-    "topRepositories": [
-      "zaccesss/melophos"
-    ]
-  },
-  {
-    "name": "bootstrap",
-    "count": 1,
-    "totalStars": 0,
-    "topRepositories": [
-      "zaccesss/dotfiles"
-    ]
-  },
-  {
-    "name": "development-environment",
-    "count": 1,
-    "totalStars": 0,
-    "topRepositories": [
-      "zaccesss/dotfiles"
-    ]
-  },
-  {
-    "name": "dotfiles",
-    "count": 1,
-    "totalStars": 0,
-    "topRepositories": [
-      "zaccesss/dotfiles"
-    ]
-  },
-  {
-    "name": "eclipse",
-    "count": 1,
-    "totalStars": 0,
-    "topRepositories": [
-      "zaccesss/dotfiles"
-    ]
-  },
-  {
-    "name": "high-contrast",
-    "count": 1,
-    "totalStars": 0,
-    "topRepositories": [
-      "zaccesss/dotfiles"
-    ]
-  },
-  {
-    "name": "jetbrains",
-    "count": 1,
-    "totalStars": 0,
-    "topRepositories": [
-      "zaccesss/dotfiles"
-    ]
-  },
-  {
-    "name": "macos",
-    "count": 1,
-    "totalStars": 0,
-    "topRepositories": [
-      "zaccesss/dotfiles"
-    ]
-  },
-  {
-    "name": "neovim",
-    "count": 1,
-    "totalStars": 0,
-    "topRepositories": [
-      "zaccesss/dotfiles"
+      "magicedy/Scoop"
     ]
   },
   {
@@ -3570,519 +3272,63 @@
     "count": 1,
     "totalStars": 0,
     "topRepositories": [
-      "zaccesss/dotfiles"
+      "magicedy/Scoop"
     ]
   },
   {
-    "name": "ssh",
+    "name": "guia",
     "count": 1,
     "totalStars": 0,
     "topRepositories": [
-      "zaccesss/dotfiles"
+      "lomaraca/motox3m-manual"
     ]
   },
   {
-    "name": "terminal",
+    "name": "html5-game",
     "count": 1,
     "totalStars": 0,
     "topRepositories": [
-      "zaccesss/dotfiles"
+      "lomaraca/motox3m-manual"
     ]
   },
   {
-    "name": "tmux",
+    "name": "juegos",
     "count": 1,
     "totalStars": 0,
     "topRepositories": [
-      "zaccesss/dotfiles"
+      "lomaraca/motox3m-manual"
     ]
   },
   {
-    "name": "vscode",
+    "name": "juegos-gratis",
     "count": 1,
     "totalStars": 0,
     "topRepositories": [
-      "zaccesss/dotfiles"
+      "lomaraca/motox3m-manual"
     ]
   },
   {
-    "name": "wsl2",
+    "name": "moto-x3m",
     "count": 1,
     "totalStars": 0,
     "topRepositories": [
-      "zaccesss/dotfiles"
+      "lomaraca/motox3m-manual"
     ]
   },
   {
-    "name": "zsh",
+    "name": "motocross",
     "count": 1,
     "totalStars": 0,
     "topRepositories": [
-      "zaccesss/dotfiles"
+      "lomaraca/motox3m-manual"
     ]
   },
   {
-    "name": "anomaly-detection",
+    "name": "motox3m",
     "count": 1,
     "totalStars": 0,
     "topRepositories": [
-      "zaccesss/phaemos"
-    ]
-  },
-  {
-    "name": "arduino",
-    "count": 1,
-    "totalStars": 0,
-    "topRepositories": [
-      "zaccesss/phaemos"
-    ]
-  },
-  {
-    "name": "condition-monitoring",
-    "count": 1,
-    "totalStars": 0,
-    "topRepositories": [
-      "zaccesss/phaemos"
-    ]
-  },
-  {
-    "name": "embedded-systems",
-    "count": 1,
-    "totalStars": 0,
-    "topRepositories": [
-      "zaccesss/phaemos"
-    ]
-  },
-  {
-    "name": "industrial-iot",
-    "count": 1,
-    "totalStars": 0,
-    "topRepositories": [
-      "zaccesss/phaemos"
-    ]
-  },
-  {
-    "name": "iot",
-    "count": 1,
-    "totalStars": 0,
-    "topRepositories": [
-      "zaccesss/phaemos"
-    ]
-  },
-  {
-    "name": "nextjs",
-    "count": 1,
-    "totalStars": 0,
-    "topRepositories": [
-      "zaccesss/phaemos"
-    ]
-  },
-  {
-    "name": "predictive-maintenance",
-    "count": 1,
-    "totalStars": 0,
-    "topRepositories": [
-      "zaccesss/phaemos"
-    ]
-  },
-  {
-    "name": "proteus",
-    "count": 1,
-    "totalStars": 0,
-    "topRepositories": [
-      "zaccesss/phaemos"
-    ]
-  },
-  {
-    "name": "redis",
-    "count": 1,
-    "totalStars": 0,
-    "topRepositories": [
-      "zaccesss/phaemos"
-    ]
-  },
-  {
-    "name": "scikit-learn",
-    "count": 1,
-    "totalStars": 0,
-    "topRepositories": [
-      "zaccesss/phaemos"
-    ]
-  },
-  {
-    "name": "stm32",
-    "count": 1,
-    "totalStars": 0,
-    "topRepositories": [
-      "zaccesss/phaemos"
-    ]
-  },
-  {
-    "name": "crud-application",
-    "count": 1,
-    "totalStars": 0,
-    "topRepositories": [
-      "undefinedx96/mernix"
-    ]
-  },
-  {
-    "name": "express",
-    "count": 1,
-    "totalStars": 0,
-    "topRepositories": [
-      "undefinedx96/mernix"
-    ]
-  },
-  {
-    "name": "mern-project",
-    "count": 1,
-    "totalStars": 0,
-    "topRepositories": [
-      "undefinedx96/mernix"
-    ]
-  },
-  {
-    "name": "mongodb",
-    "count": 1,
-    "totalStars": 0,
-    "topRepositories": [
-      "undefinedx96/mernix"
-    ]
-  },
-  {
-    "name": "video-player",
-    "count": 1,
-    "totalStars": 0,
-    "topRepositories": [
-      "undefinedx96/mernix"
-    ]
-  },
-  {
-    "name": "among-us",
-    "count": 1,
-    "totalStars": 0,
-    "topRepositories": [
-      "kaan38/NexoraMenu"
-    ]
-  },
-  {
-    "name": "among-us-mod",
-    "count": 1,
-    "totalStars": 0,
-    "topRepositories": [
-      "kaan38/NexoraMenu"
-    ]
-  },
-  {
-    "name": "among-us-mod-menu",
-    "count": 1,
-    "totalStars": 0,
-    "topRepositories": [
-      "kaan38/NexoraMenu"
-    ]
-  },
-  {
-    "name": "among-us-mods",
-    "count": 1,
-    "totalStars": 0,
-    "topRepositories": [
-      "kaan38/NexoraMenu"
-    ]
-  },
-  {
-    "name": "amongus",
-    "count": 1,
-    "totalStars": 0,
-    "topRepositories": [
-      "kaan38/NexoraMenu"
-    ]
-  },
-  {
-    "name": "anticheat",
-    "count": 1,
-    "totalStars": 0,
-    "topRepositories": [
-      "kaan38/NexoraMenu"
-    ]
-  },
-  {
-    "name": "bepinex",
-    "count": 1,
-    "totalStars": 0,
-    "topRepositories": [
-      "kaan38/NexoraMenu"
-    ]
-  },
-  {
-    "name": "csharp",
-    "count": 1,
-    "totalStars": 0,
-    "topRepositories": [
-      "kaan38/NexoraMenu"
-    ]
-  },
-  {
-    "name": "game-mod",
-    "count": 1,
-    "totalStars": 0,
-    "topRepositories": [
-      "kaan38/NexoraMenu"
-    ]
-  },
-  {
-    "name": "gplv3",
-    "count": 1,
-    "totalStars": 0,
-    "topRepositories": [
-      "kaan38/NexoraMenu"
-    ]
-  },
-  {
-    "name": "harmony",
-    "count": 1,
-    "totalStars": 0,
-    "topRepositories": [
-      "kaan38/NexoraMenu"
-    ]
-  },
-  {
-    "name": "il2cpp",
-    "count": 1,
-    "totalStars": 0,
-    "topRepositories": [
-      "kaan38/NexoraMenu"
-    ]
-  },
-  {
-    "name": "mod-menu",
-    "count": 1,
-    "totalStars": 0,
-    "topRepositories": [
-      "kaan38/NexoraMenu"
-    ]
-  },
-  {
-    "name": "unity",
-    "count": 1,
-    "totalStars": 0,
-    "topRepositories": [
-      "kaan38/NexoraMenu"
-    ]
-  },
-  {
-    "name": "dinguschan",
-    "count": 1,
-    "totalStars": 0,
-    "topRepositories": [
-      "10224530/GUST"
-    ]
-  },
-  {
-    "name": "goguardian-bypass",
-    "count": 1,
-    "totalStars": 0,
-    "topRepositories": [
-      "10224530/GUST"
-    ]
-  },
-  {
-    "name": "lightspeed-bypass",
-    "count": 1,
-    "totalStars": 0,
-    "topRepositories": [
-      "10224530/GUST"
-    ]
-  },
-  {
-    "name": "maintained",
-    "count": 1,
-    "totalStars": 0,
-    "topRepositories": [
-      "10224530/GUST"
-    ]
-  },
-  {
-    "name": "pr0xy",
-    "count": 1,
-    "totalStars": 0,
-    "topRepositories": [
-      "10224530/GUST"
-    ]
-  },
-  {
-    "name": "proxies-for-school",
-    "count": 1,
-    "totalStars": 0,
-    "topRepositories": [
-      "10224530/GUST"
-    ]
-  },
-  {
-    "name": "proxies-for-school-chromebook",
-    "count": 1,
-    "totalStars": 0,
-    "topRepositories": [
-      "10224530/GUST"
-    ]
-  },
-  {
-    "name": "proxy-site",
-    "count": 1,
-    "totalStars": 0,
-    "topRepositories": [
-      "10224530/GUST"
-    ]
-  },
-  {
-    "name": "school-proxy",
-    "count": 1,
-    "totalStars": 0,
-    "topRepositories": [
-      "10224530/GUST"
-    ]
-  },
-  {
-    "name": "securly-bypass",
-    "count": 1,
-    "totalStars": 0,
-    "topRepositories": [
-      "10224530/GUST"
-    ]
-  },
-  {
-    "name": "unblockable",
-    "count": 1,
-    "totalStars": 0,
-    "topRepositories": [
-      "10224530/GUST"
-    ]
-  },
-  {
-    "name": "binance",
-    "count": 1,
-    "totalStars": 0,
-    "topRepositories": [
-      "siebly/binance-api-v1-path-checker"
-    ]
-  },
-  {
-    "name": "binance-api",
-    "count": 1,
-    "totalStars": 0,
-    "topRepositories": [
-      "siebly/binance-api-v1-path-checker"
-    ]
-  },
-  {
-    "name": "angular",
-    "count": 1,
-    "totalStars": 0,
-    "topRepositories": [
-      "shsatpracticetest/paperless-ng"
-    ]
-  },
-  {
-    "name": "archiving",
-    "count": 1,
-    "totalStars": 0,
-    "topRepositories": [
-      "shsatpracticetest/paperless-ng"
-    ]
-  },
-  {
-    "name": "django",
-    "count": 1,
-    "totalStars": 0,
-    "topRepositories": [
-      "shsatpracticetest/paperless-ng"
-    ]
-  },
-  {
-    "name": "dms",
-    "count": 1,
-    "totalStars": 0,
-    "topRepositories": [
-      "shsatpracticetest/paperless-ng"
-    ]
-  },
-  {
-    "name": "document-management-system",
-    "count": 1,
-    "totalStars": 0,
-    "topRepositories": [
-      "shsatpracticetest/paperless-ng"
-    ]
-  },
-  {
-    "name": "full-text-search",
-    "count": 1,
-    "totalStars": 0,
-    "topRepositories": [
-      "shsatpracticetest/paperless-ng"
-    ]
-  },
-  {
-    "name": "bitcoin-flasher",
-    "count": 1,
-    "totalStars": 0,
-    "topRepositories": [
-      "Fyramnid/Flash-USDT-Sender-Tool-Review-Demostration-Web-Online"
-    ]
-  },
-  {
-    "name": "flash-usdt-merchant-integration",
-    "count": 1,
-    "totalStars": 0,
-    "topRepositories": [
-      "Fyramnid/Flash-USDT-Sender-Tool-Review-Demostration-Web-Online"
-    ]
-  },
-  {
-    "name": "flash-usdt-smart-contracts-trc20",
-    "count": 1,
-    "totalStars": 0,
-    "topRepositories": [
-      "Fyramnid/Flash-USDT-Sender-Tool-Review-Demostration-Web-Online"
-    ]
-  },
-  {
-    "name": "flash-usdt-wallet-simulator",
-    "count": 1,
-    "totalStars": 0,
-    "topRepositories": [
-      "Fyramnid/Flash-USDT-Sender-Tool-Review-Demostration-Web-Online"
-    ]
-  },
-  {
-    "name": "flash-usdt-wallet-stimulator",
-    "count": 1,
-    "totalStars": 0,
-    "topRepositories": [
-      "Fyramnid/Flash-USDT-Sender-Tool-Review-Demostration-Web-Online"
-    ]
-  },
-  {
-    "name": "trc20-flash-services",
-    "count": 1,
-    "totalStars": 0,
-    "topRepositories": [
-      "Fyramnid/Flash-USDT-Sender-Tool-Review-Demostration-Web-Online"
-    ]
-  },
-  {
-    "name": "what-is-flash-bitcoin",
-    "count": 1,
-    "totalStars": 0,
-    "topRepositories": [
-      "Fyramnid/Flash-USDT-Sender-Tool-Review-Demostration-Web-Online"
-    ]
-  },
-  {
-    "name": "what-is-flash-usdt",
-    "count": 1,
-    "totalStars": 0,
-    "topRepositories": [
-      "Fyramnid/Flash-USDT-Sender-Tool-Review-Demostration-Web-Online"
+      "lomaraca/motox3m-manual"
     ]
   },
   {
@@ -4110,7 +3356,39 @@
     ]
   },
   {
+    "name": "proxies",
+    "count": 1,
+    "totalStars": 0,
+    "topRepositories": [
+      "ShutUpYouSlut/Inter-Forky"
+    ]
+  },
+  {
+    "name": "school",
+    "count": 1,
+    "totalStars": 0,
+    "topRepositories": [
+      "ShutUpYouSlut/Inter-Forky"
+    ]
+  },
+  {
+    "name": "unblocked",
+    "count": 1,
+    "totalStars": 0,
+    "topRepositories": [
+      "ShutUpYouSlut/Inter-Forky"
+    ]
+  },
+  {
     "name": "unblockers",
+    "count": 1,
+    "totalStars": 0,
+    "topRepositories": [
+      "ShutUpYouSlut/Inter-Forky"
+    ]
+  },
+  {
+    "name": "web-proxy",
     "count": 1,
     "totalStars": 0,
     "topRepositories": [
@@ -4459,6 +3737,38 @@
     "totalStars": 0,
     "topRepositories": [
       "bensams/671"
+    ]
+  },
+  {
+    "name": "cryptopals",
+    "count": 1,
+    "totalStars": 0,
+    "topRepositories": [
+      "loki-s3c/ctf-casefiles"
+    ]
+  },
+  {
+    "name": "education",
+    "count": 1,
+    "totalStars": 0,
+    "topRepositories": [
+      "loki-s3c/ctf-casefiles"
+    ]
+  },
+  {
+    "name": "pwn",
+    "count": 1,
+    "totalStars": 0,
+    "topRepositories": [
+      "loki-s3c/ctf-casefiles"
+    ]
+  },
+  {
+    "name": "writeup",
+    "count": 1,
+    "totalStars": 0,
+    "topRepositories": [
+      "loki-s3c/ctf-casefiles"
     ]
   },
   {

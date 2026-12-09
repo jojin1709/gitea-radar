@@ -1,8 +1,8 @@
 [
   {
     "name": "Go",
-    "count": 49,
-    "totalStars": 1539,
+    "count": 55,
+    "totalStars": 1540,
     "color": "#00ADD8",
     "topRepositories": [
       "xorm/xorm",
@@ -14,20 +14,20 @@
   },
   {
     "name": "Markdown",
-    "count": 7,
+    "count": 8,
     "totalStars": 262,
     "color": "#64748B",
     "topRepositories": [
       "gitea/awesome-gitea",
       "xorm/manual-zh-CN",
       "gitea/gitea-tea-skill",
-      "Kakato/Skill-Ku",
-      "Maissour3/technical-references"
+      "jl2505/k404",
+      "Kakato/Skill-Ku"
     ]
   },
   {
     "name": "Java",
-    "count": 17,
+    "count": 18,
     "totalStars": 181,
     "color": "#B07219",
     "topRepositories": [
@@ -40,8 +40,8 @@
   },
   {
     "name": "JavaScript",
-    "count": 26,
-    "totalStars": 119,
+    "count": 29,
+    "totalStars": 118,
     "color": "#F1E05A",
     "topRepositories": [
       "DuarteSantos/openGym",
@@ -76,7 +76,7 @@
   },
   {
     "name": "TypeScript",
-    "count": 16,
+    "count": 15,
     "totalStars": 62,
     "color": "#3178C6",
     "topRepositories": [
@@ -89,73 +89,75 @@
   },
   {
     "name": "C#",
-    "count": 11,
+    "count": 12,
     "totalStars": 52,
     "color": "#64748B",
     "topRepositories": [
       "BladeMight/Mahou",
       "Eldesan/wotlk-windows-launcher",
-      "MrDrone-ru/Mahou_ney",
-      "Demtakeniri/Rune-Walkers",
-      "pepeshima/pepemoments"
+      "pepeshima/pepemoments",
+      "Rando/RegexBuilder-master",
+      "Demtakeniri/Rune-Walkers"
     ]
   },
   {
     "name": "HTML",
-    "count": 8,
-    "totalStars": 34,
+    "count": 11,
+    "totalStars": 35,
     "color": "#E34C26",
     "topRepositories": [
       "gitea/theme",
       "gitea/website",
       "xorm/website2",
-      "0x61nas/website",
-      "firavoyage/blogging"
+      "milke520/Auroraboom",
+      "thebenmeadows/tbm"
     ]
   },
   {
     "name": "Python",
-    "count": 36,
-    "totalStars": 31,
+    "count": 37,
+    "totalStars": 33,
     "color": "#3572A5",
     "topRepositories": [
       "yige/github2gitea",
       "MyEMS/MyEMS",
       "vsnits/Phibrajry",
       "nazdridoy/ngpt",
-      "XiWenrui/LINGUAE"
+      "loki-s3c/ctf-casefiles"
     ]
   },
   {
     "name": "Dockerfile",
-    "count": 2,
+    "count": 3,
     "totalStars": 29,
     "color": "#64748B",
     "topRepositories": [
       "gitea/runner-images",
-      "lunny/slides"
+      "lunny/slides",
+      "slashdreama/ubuntu-dind-feature"
     ]
   },
   {
     "name": "Shell",
-    "count": 11,
-    "totalStars": 25,
+    "count": 15,
+    "totalStars": 26,
     "color": "#89E051",
     "topRepositories": [
       "QYG2297248353/appstore-1panel",
       "gitea/test-openldap",
-      "rcn143h3k/act-test",
       "Han/Han.GJK",
-      "Gtajisan/Action-Recovery-Builder"
+      "zaccesss/dotfiles",
+      "EvergreenCrypto/docker-finance"
     ]
   },
   {
     "name": "SVG",
-    "count": 1,
+    "count": 2,
     "totalStars": 23,
     "color": "#64748B",
     "topRepositories": [
-      "KudbiOdd/easy-switch-hacking-shise"
+      "KudbiOdd/easy-switch-hacking-shise",
+      "HafiziRuslan/.profile"
     ]
   },
   {
@@ -170,26 +172,27 @@
   },
   {
     "name": "Makefile",
-    "count": 3,
+    "count": 4,
     "totalStars": 16,
     "color": "#64748B",
     "topRepositories": [
       "rozhuk.im/freebsd-ports",
       "gitea/actions-proto-def",
+      "Mnskkyy/proprietary_vendor_xiaomi_rodin-miuicamera",
       "gitea/redirects"
     ]
   },
   {
     "name": "C",
-    "count": 7,
+    "count": 8,
     "totalStars": 15,
     "color": "#555555",
     "topRepositories": [
       "rozhuk.im/freebsd",
       "SeeTheWall/shader-desk",
+      "theweathervane/a3mx",
       "postgis/postgis",
-      "yoelrm/CVE-2021-4034",
-      "mittorn/CVE-2023-33107"
+      "yoelrm/CVE-2021-4034"
     ]
   },
   {
@@ -206,25 +209,26 @@
   },
   {
     "name": "CSS",
-    "count": 2,
-    "totalStars": 10,
+    "count": 3,
+    "totalStars": 11,
     "color": "#563D7C",
     "topRepositories": [
       "goftp/ftpd",
-      "pooneyy/1Panel-Appstore"
+      "pooneyy/1Panel-Appstore",
+      "scorpp13/hypr-void"
     ]
   },
   {
     "name": "Rust",
-    "count": 5,
+    "count": 7,
     "totalStars": 8,
     "color": "#DEA584",
     "topRepositories": [
       "pipelight/pipelight",
       "Goubayu_WuTeng/Turtle-WOW-BENILLA",
-      "tda_45/Night-Survivor-Remaster",
       "woolster2020/vc",
-      "strk-ai-agent/mobilizon-cli"
+      "zaccesss/zacess",
+      "alexandercoop/aoc_2026"
     ]
   },
   {
@@ -238,12 +242,11 @@
   },
   {
     "name": "PowerShell",
-    "count": 4,
+    "count": 3,
     "totalStars": 4,
     "color": "#64748B",
     "topRepositories": [
       "naz888z/workflow-playbook",
-      "magicedy/Scoop",
       "anhtn512/burp-burp",
       "mureeb/burp-pro"
     ]
@@ -289,6 +292,17 @@
     ]
   },
   {
+    "name": "Zig",
+    "count": 3,
+    "totalStars": 1,
+    "color": "#EC915C",
+    "topRepositories": [
+      "Curry44424/zig-cardservices",
+      "tjira/zinq",
+      "analytics.moe/analytics-server"
+    ]
+  },
+  {
     "name": "F*",
     "count": 3,
     "totalStars": 1,
@@ -320,22 +334,12 @@
     ]
   },
   {
-    "name": "Zig",
-    "count": 2,
-    "totalStars": 1,
-    "color": "#EC915C",
-    "topRepositories": [
-      "tjira/zinq",
-      "analytics.moe/analytics-server"
-    ]
-  },
-  {
-    "name": "templ",
+    "name": "Nix",
     "count": 1,
     "totalStars": 1,
-    "color": "#64748B",
+    "color": "#7E7EFF",
     "topRepositories": [
-      "magicedy/scoop-bucket-m"
+      "techknowlogick/tklk-flake"
     ]
   },
   {
@@ -371,10 +375,29 @@
     "totalStars": 0,
     "color": "#4F5D95",
     "topRepositories": [
+      "psikiyatri-rehberi/psikolog-web-sitesi-kiti",
       "mrsokol491/gitproject",
       "pckeeper11/My-Project2",
-      "Afif-Ghazanfar/Praktikum-FPW-Afif-Ghazanfar-2410631170054",
-      "ciabutas/tg-uploader"
+      "Afif-Ghazanfar/Praktikum-FPW-Afif-Ghazanfar-2410631170054"
+    ]
+  },
+  {
+    "name": "AutoHotkey",
+    "count": 2,
+    "totalStars": 0,
+    "color": "#64748B",
+    "topRepositories": [
+      "Rando/craft-helper-poe2",
+      "Rando/craft-helper-poe1"
+    ]
+  },
+  {
+    "name": "Astro",
+    "count": 1,
+    "totalStars": 0,
+    "color": "#64748B",
+    "topRepositories": [
+      "honeok/hlog"
     ]
   },
   {

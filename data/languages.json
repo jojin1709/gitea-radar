@@ -2,7 +2,7 @@
   {
     "name": "Go",
     "count": 55,
-    "totalStars": 1540,
+    "totalStars": 1542,
     "color": "#00ADD8",
     "topRepositories": [
       "xorm/xorm",
@@ -14,15 +14,15 @@
   },
   {
     "name": "Markdown",
-    "count": 8,
+    "count": 12,
     "totalStars": 262,
     "color": "#64748B",
     "topRepositories": [
       "gitea/awesome-gitea",
       "xorm/manual-zh-CN",
       "gitea/gitea-tea-skill",
-      "jl2505/k404",
-      "Kakato/Skill-Ku"
+      "Maissour3/technical-references",
+      "tradeguideshub/temp-staff-shift-handover"
     ]
   },
   {
@@ -40,8 +40,8 @@
   },
   {
     "name": "JavaScript",
-    "count": 29,
-    "totalStars": 118,
+    "count": 31,
+    "totalStars": 121,
     "color": "#F1E05A",
     "topRepositories": [
       "DuarteSantos/openGym",
@@ -63,21 +63,21 @@
   },
   {
     "name": "C++",
-    "count": 8,
+    "count": 6,
     "totalStars": 69,
     "color": "#F34B7D",
     "topRepositories": [
       "akouzoukos/apotris",
       "JerryALT/iw3sp_mod",
       "sasko.usinov/orbitiny-desktop",
-      "CatIsNotFound/Tiny.cpp",
-      "jawuku/nixos"
+      "hikaru1984/newrl",
+      "fainted09/FiveM-Mod-Menu"
     ]
   },
   {
     "name": "TypeScript",
-    "count": 15,
-    "totalStars": 62,
+    "count": 16,
+    "totalStars": 61,
     "color": "#3178C6",
     "topRepositories": [
       "gitea/docs",
@@ -89,41 +89,41 @@
   },
   {
     "name": "C#",
-    "count": 12,
+    "count": 11,
     "totalStars": 52,
     "color": "#64748B",
     "topRepositories": [
       "BladeMight/Mahou",
       "Eldesan/wotlk-windows-launcher",
-      "pepeshima/pepemoments",
-      "Rando/RegexBuilder-master",
-      "Demtakeniri/Rune-Walkers"
+      "MrDrone-ru/Mahou_ney",
+      "Demtakeniri/Rune-Walkers",
+      "othertime/gratisforgratis"
     ]
   },
   {
     "name": "HTML",
-    "count": 11,
+    "count": 8,
     "totalStars": 35,
     "color": "#E34C26",
     "topRepositories": [
       "gitea/theme",
       "gitea/website",
       "xorm/website2",
-      "milke520/Auroraboom",
-      "thebenmeadows/tbm"
+      "chacentavo2/chacentavos-repository",
+      "MiguelReiriz/FinanceTrack"
     ]
   },
   {
     "name": "Python",
-    "count": 37,
-    "totalStars": 33,
+    "count": 38,
+    "totalStars": 31,
     "color": "#3572A5",
     "topRepositories": [
       "yige/github2gitea",
       "MyEMS/MyEMS",
       "vsnits/Phibrajry",
       "nazdridoy/ngpt",
-      "loki-s3c/ctf-casefiles"
+      "AuberyLis/FillyFill"
     ]
   },
   {
@@ -139,25 +139,24 @@
   },
   {
     "name": "Shell",
-    "count": 15,
-    "totalStars": 26,
+    "count": 11,
+    "totalStars": 25,
     "color": "#89E051",
     "topRepositories": [
       "QYG2297248353/appstore-1panel",
       "gitea/test-openldap",
       "Han/Han.GJK",
-      "zaccesss/dotfiles",
-      "EvergreenCrypto/docker-finance"
+      "ChesterTsai/NLIS",
+      "Gtajisan/Action-Recovery-Builder"
     ]
   },
   {
     "name": "SVG",
-    "count": 2,
+    "count": 1,
     "totalStars": 23,
     "color": "#64748B",
     "topRepositories": [
-      "KudbiOdd/easy-switch-hacking-shise",
-      "HafiziRuslan/.profile"
+      "KudbiOdd/easy-switch-hacking-shise"
     ]
   },
   {
@@ -172,62 +171,62 @@
   },
   {
     "name": "Makefile",
-    "count": 4,
+    "count": 3,
     "totalStars": 16,
     "color": "#64748B",
     "topRepositories": [
       "rozhuk.im/freebsd-ports",
       "gitea/actions-proto-def",
-      "Mnskkyy/proprietary_vendor_xiaomi_rodin-miuicamera",
       "gitea/redirects"
     ]
   },
   {
     "name": "C",
-    "count": 8,
+    "count": 11,
     "totalStars": 15,
     "color": "#555555",
     "topRepositories": [
       "rozhuk.im/freebsd",
       "SeeTheWall/shader-desk",
-      "theweathervane/a3mx",
       "postgis/postgis",
-      "yoelrm/CVE-2021-4034"
+      "chizunoyama/dl-watch",
+      "theweathervane/a3mx"
+    ]
+  },
+  {
+    "name": "CSS",
+    "count": 5,
+    "totalStars": 11,
+    "color": "#563D7C",
+    "topRepositories": [
+      "goftp/ftpd",
+      "scorpp13/hypr-void",
+      "jefflance/chezmoi",
+      "qikp/website",
+      "pooneyy/1Panel-Appstore"
     ]
   },
   {
     "name": "Vue",
-    "count": 4,
+    "count": 3,
     "totalStars": 11,
     "color": "#41B883",
     "topRepositories": [
       "gerazo/eltelive",
       "sapk/explore-webapp",
-      "WebPlay/client",
-      "ajie-17/shiyan4"
-    ]
-  },
-  {
-    "name": "CSS",
-    "count": 3,
-    "totalStars": 11,
-    "color": "#563D7C",
-    "topRepositories": [
-      "goftp/ftpd",
-      "pooneyy/1Panel-Appstore",
-      "scorpp13/hypr-void"
+      "WebPlay/client"
     ]
   },
   {
     "name": "Rust",
-    "count": 7,
-    "totalStars": 8,
+    "count": 5,
+    "totalStars": 7,
     "color": "#DEA584",
     "topRepositories": [
       "pipelight/pipelight",
       "Goubayu_WuTeng/Turtle-WOW-BENILLA",
+      "DreamerTheBurp22nd/How",
       "woolster2020/vc",
-      "zaccesss/zacess",
       "alexandercoop/aoc_2026"
     ]
   },
@@ -242,11 +241,12 @@
   },
   {
     "name": "PowerShell",
-    "count": 3,
+    "count": 4,
     "totalStars": 4,
     "color": "#64748B",
     "topRepositories": [
       "naz888z/workflow-playbook",
+      "magicedy/Scoop",
       "anhtn512/burp-burp",
       "mureeb/burp-pro"
     ]
@@ -292,17 +292,6 @@
     ]
   },
   {
-    "name": "Zig",
-    "count": 3,
-    "totalStars": 1,
-    "color": "#EC915C",
-    "topRepositories": [
-      "Curry44424/zig-cardservices",
-      "tjira/zinq",
-      "analytics.moe/analytics-server"
-    ]
-  },
-  {
     "name": "F*",
     "count": 3,
     "totalStars": 1,
@@ -314,32 +303,22 @@
     ]
   },
   {
-    "name": "Batchfile",
-    "count": 2,
-    "totalStars": 1,
-    "color": "#64748B",
-    "topRepositories": [
-      "andry81/contools--curl",
-      "andry81/contools"
-    ]
-  },
-  {
     "name": "Lua",
     "count": 2,
     "totalStars": 1,
     "color": "#000080",
     "topRepositories": [
-      "ju5tA1ex/CutsceneAndMenuDetection",
+      "cru-sh/wow1.14--",
       "YCaTGameRT/CaT_VoxeLibre_Tools"
     ]
   },
   {
-    "name": "Nix",
+    "name": "templ",
     "count": 1,
     "totalStars": 1,
-    "color": "#7E7EFF",
+    "color": "#64748B",
     "topRepositories": [
-      "techknowlogick/tklk-flake"
+      "magicedy/scoop-bucket-m"
     ]
   },
   {
@@ -349,6 +328,15 @@
     "color": "#64748B",
     "topRepositories": [
       "vquie/act_runner-helm"
+    ]
+  },
+  {
+    "name": "Batchfile",
+    "count": 1,
+    "totalStars": 1,
+    "color": "#64748B",
+    "topRepositories": [
+      "andry81/contools"
     ]
   },
   {
@@ -370,34 +358,60 @@
     ]
   },
   {
+    "name": "Zig",
+    "count": 1,
+    "totalStars": 1,
+    "color": "#EC915C",
+    "topRepositories": [
+      "analytics.moe/analytics-server"
+    ]
+  },
+  {
     "name": "PHP",
-    "count": 4,
+    "count": 3,
     "totalStars": 0,
     "color": "#4F5D95",
     "topRepositories": [
-      "psikiyatri-rehberi/psikolog-web-sitesi-kiti",
-      "mrsokol491/gitproject",
-      "pckeeper11/My-Project2",
-      "Afif-Ghazanfar/Praktikum-FPW-Afif-Ghazanfar-2410631170054"
+      "imri/EuroCMS",
+      "joomla/packages",
+      "psikiyatri-rehberi/psikolog-web-sitesi-kiti"
     ]
   },
   {
-    "name": "AutoHotkey",
+    "name": "Dart",
     "count": 2,
     "totalStars": 0,
-    "color": "#64748B",
+    "color": "#00B4AB",
     "topRepositories": [
-      "Rando/craft-helper-poe2",
-      "Rando/craft-helper-poe1"
+      "ProjectFS/nearwhite",
+      "application/coco_clipboard_scanner"
     ]
   },
   {
-    "name": "Astro",
+    "name": "TeX",
     "count": 1,
     "totalStars": 0,
     "color": "#64748B",
     "topRepositories": [
-      "honeok/hlog"
+      "gittest26-itp/Test_Sync_2"
+    ]
+  },
+  {
+    "name": "mcfunction",
+    "count": 1,
+    "totalStars": 0,
+    "color": "#64748B",
+    "topRepositories": [
+      "wifi-left/Map-MiniGames"
+    ]
+  },
+  {
+    "name": "Jinja",
+    "count": 1,
+    "totalStars": 0,
+    "color": "#64748B",
+    "topRepositories": [
+      "AL1S233/cloud-als-portfolio"
     ]
   },
   {
@@ -407,24 +421,6 @@
     "color": "#64748B",
     "topRepositories": [
       "vianandaMegaria/source"
-    ]
-  },
-  {
-    "name": "Unity3D Asset",
-    "count": 1,
-    "totalStars": 0,
-    "color": "#64748B",
-    "topRepositories": [
-      "MantraGuo/FirstCocos"
-    ]
-  },
-  {
-    "name": "Dart",
-    "count": 1,
-    "totalStars": 0,
-    "color": "#00B4AB",
-    "topRepositories": [
-      "application/coco_clipboard_scanner"
     ]
   }
 ]

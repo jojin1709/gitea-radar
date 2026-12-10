@@ -3,8 +3,8 @@
     "id": "other",
     "name": "Other",
     "description": "Uncategorized and emerging open-source software",
-    "count": 277,
-    "totalStars": 875,
+    "count": 269,
+    "totalStars": 879,
     "iconName": "Folder",
     "topRepositories": [
       "gitea/gitea-mcp",
@@ -18,23 +18,38 @@
     "id": "cybersecurity",
     "name": "Cybersecurity",
     "description": "Security testing, exploit tools, cryptography, threat analysis, and pentesting",
-    "count": 45,
+    "count": 44,
     "totalStars": 57,
     "iconName": "Shield",
     "topRepositories": [
       "DuarteSantos/openGym",
       "cp-api-mirror/wl",
-      "DreamerTheBurp22nd/How",
       "jc-denton/OPSEC-OSINT-Tools",
-      "dadidang/zinc"
+      "dadidang/zinc",
+      "VernonG/FiveM-External-Cheat"
+    ]
+  },
+  {
+    "id": "ai",
+    "name": "AI",
+    "description": "Artificial intelligence, LLMs, neural networks, and generative models",
+    "count": 24,
+    "totalStars": 21,
+    "iconName": "Sparkles",
+    "topRepositories": [
+      "nazdridoy/ngpt",
+      "yunrongy424-oss/chatgpt-plus-china-guide",
+      "MuseAiBot/muse-recreations",
+      "PublicAffairs/openai-github-copilot",
+      "serpdotai/bark-with-voice-clone"
     ]
   },
   {
     "id": "cli",
     "name": "CLI",
     "description": "Command-line tools, terminal utilities, shell scripts, and TUI apps",
-    "count": 24,
-    "totalStars": 492,
+    "count": 23,
+    "totalStars": 493,
     "iconName": "Terminal",
     "topRepositories": [
       "gitea/tea",
@@ -42,36 +57,6 @@
       "Oringo-Client/Oringo-Client",
       "Pizza-Client/Pizza-Client",
       "Cheeto-Client/Cheeto-Client"
-    ]
-  },
-  {
-    "id": "ai",
-    "name": "AI",
-    "description": "Artificial intelligence, LLMs, neural networks, and generative models",
-    "count": 23,
-    "totalStars": 21,
-    "iconName": "Sparkles",
-    "topRepositories": [
-      "nazdridoy/ngpt",
-      "Kakato/lyric-video-skills",
-      "PublicAffairs/openai-github-copilot",
-      "serpdotai/bark-with-voice-clone",
-      "serpdotai/ChatGPT-Plugins"
-    ]
-  },
-  {
-    "id": "web",
-    "name": "Web",
-    "description": "Frontend frameworks, fullstack web apps, web components, and WASM",
-    "count": 17,
-    "totalStars": 77,
-    "iconName": "Globe",
-    "topRepositories": [
-      "DuarteSantos/openGym",
-      "lunny/tango",
-      "nettleweb/nettleweb",
-      "WebPlay/client",
-      "undefinedx96/mernix"
     ]
   },
   {
@@ -87,6 +72,21 @@
       "its-theo/NukeCord",
       "VernonG/FiveM-External-Cheat",
       "willylands/FiveM-External-Cheat"
+    ]
+  },
+  {
+    "id": "web",
+    "name": "Web",
+    "description": "Frontend frameworks, fullstack web apps, web components, and WASM",
+    "count": 15,
+    "totalStars": 77,
+    "iconName": "Globe",
+    "topRepositories": [
+      "DuarteSantos/openGym",
+      "lunny/tango",
+      "nettleweb/nettleweb",
+      "WebPlay/client",
+      "ShutUpYouSlut/Inter-Forky"
     ]
   },
   {
@@ -123,30 +123,15 @@
     "id": "games",
     "name": "Games",
     "description": "Game development, game engines, graphics, shaders, and interactive entertainment",
-    "count": 10,
+    "count": 9,
     "totalStars": 9,
     "iconName": "Gamepad2",
     "topRepositories": [
       "nettleweb/nettleweb",
-      "Kakato/lyric-video-skills",
       "ShutUpYouSlut/Inter-Forky",
       "dadidang/zinc",
-      "pckiller2016/ponytail"
-    ]
-  },
-  {
-    "id": "developer-tools",
-    "name": "Developer Tools",
-    "description": "Compilers, linters, debuggers, SDKs, formatters, and IDE utilities",
-    "count": 7,
-    "totalStars": 67,
-    "iconName": "Wrench",
-    "topRepositories": [
-      "gitea/go-sdk",
-      "gitea/sdk.js",
-      "AuberyLis/FillyFill",
-      "gitea/go-org",
-      "hexmos/FreeDevTools"
+      "pckiller2016/ponytail",
+      "FlowMagic/redENGINE-FiveM"
     ]
   },
   {
@@ -165,15 +150,29 @@
     ]
   },
   {
+    "id": "developer-tools",
+    "name": "Developer Tools",
+    "description": "Compilers, linters, debuggers, SDKs, formatters, and IDE utilities",
+    "count": 5,
+    "totalStars": 67,
+    "iconName": "Wrench",
+    "topRepositories": [
+      "gitea/go-sdk",
+      "gitea/sdk.js",
+      "hexmos/FreeDevTools",
+      "pckiller2016/ponytail",
+      "rubayet123/rea"
+    ]
+  },
+  {
     "id": "databases",
     "name": "Databases",
     "description": "Relational databases, NoSQL, ORM, key-value stores, and caching layers",
-    "count": 5,
+    "count": 4,
     "totalStars": 417,
     "iconName": "Database",
     "topRepositories": [
       "xorm/xorm",
-      "undefinedx96/mernix",
       "serpdotai/bark-with-voice-clone",
       "Falcon/Falcon.StoredProcedureRunner",
       "mmattklaus/go-jwt-demo"
@@ -210,11 +209,11 @@
     "name": "Self-hosted",
     "description": "Homelab software, private cloud, home servers, and personal productivity services",
     "count": 2,
-    "totalStars": 42,
+    "totalStars": 43,
     "iconName": "Home",
     "topRepositories": [
       "DuarteSantos/openGym",
-      "MoneroTalks/PrivateRail"
+      "paoloronco/OrbitPage"
     ]
   },
   {

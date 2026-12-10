@@ -14,25 +14,13 @@
   {
     "name": "gitea",
     "count": 15,
-    "totalStars": 710,
+    "totalStars": 711,
     "topRepositories": [
       "gitea/tea",
       "gitea/gitea-mcp",
       "gitea/helm-gitea",
       "gitea/go-sdk",
       "gitnex/GitNex"
-    ]
-  },
-  {
-    "name": "go",
-    "count": 9,
-    "totalStars": 20,
-    "topRepositories": [
-      "gitea/gitea-vet",
-      "jolheiser/sip",
-      "xuri/excelize",
-      "gitea/go-org",
-      "dadidang/zinc"
     ]
   },
   {
@@ -252,9 +240,21 @@
     ]
   },
   {
+    "name": "go",
+    "count": 8,
+    "totalStars": 20,
+    "topRepositories": [
+      "gitea/gitea-vet",
+      "jolheiser/sip",
+      "xuri/excelize",
+      "dadidang/zinc",
+      "MrEchoFi/BannerGrapV2"
+    ]
+  },
+  {
     "name": "cli",
     "count": 6,
-    "totalStars": 319,
+    "totalStars": 320,
     "topRepositories": [
       "gitea/tea",
       "gitea/cli",
@@ -333,17 +333,6 @@
       "PublicAffairs/openai-github-copilot",
       "mmattklaus/go-jwt-demo",
       "jolheiser/pwn"
-    ]
-  },
-  {
-    "name": "git",
-    "count": 4,
-    "totalStars": 205,
-    "topRepositories": [
-      "gitea/gitea-mcp",
-      "gitnex/GitNex",
-      "gitea/cli",
-      "Mark-Waite/git-plugin"
     ]
   },
   {
@@ -446,6 +435,16 @@
     ]
   },
   {
+    "name": "git",
+    "count": 3,
+    "totalStars": 206,
+    "topRepositories": [
+      "gitea/gitea-mcp",
+      "gitnex/GitNex",
+      "gitea/cli"
+    ]
+  },
+  {
     "name": "full-version",
     "count": 3,
     "totalStars": 49,
@@ -463,16 +462,6 @@
       "Oringo-Client/Oringo-Client-Supporter",
       "Pizza-Client/Pizza-Client-Supporter",
       "FunnyMap-Extras/FunnyMap-Extras"
-    ]
-  },
-  {
-    "name": "react",
-    "count": 3,
-    "totalStars": 43,
-    "topRepositories": [
-      "DuarteSantos/openGym",
-      "undefinedx96/mernix",
-      "ToolAnchor/websitegeek-seo-suite-tools"
     ]
   },
   {
@@ -566,26 +555,6 @@
     ]
   },
   {
-    "name": "agent-skills",
-    "count": 3,
-    "totalStars": 0,
-    "topRepositories": [
-      "Kakato/lyric-video-skills",
-      "pckiller2016/ponytail",
-      "rubayet123/rea"
-    ]
-  },
-  {
-    "name": "claude-code",
-    "count": 3,
-    "totalStars": 0,
-    "topRepositories": [
-      "Kakato/lyric-video-skills",
-      "pckiller2016/ponytail",
-      "rubayet123/rea"
-    ]
-  },
-  {
     "name": "llm",
     "count": 3,
     "totalStars": 0,
@@ -650,66 +619,12 @@
     ]
   },
   {
-    "name": "windows",
+    "name": "react",
     "count": 2,
     "totalStars": 43,
     "topRepositories": [
-      "BladeMight/Mahou",
-      "magicedy/Scoop"
-    ]
-  },
-  {
-    "name": "winapi",
-    "count": 2,
-    "totalStars": 43,
-    "topRepositories": [
-      "BladeMight/Mahou",
-      "MrDrone-ru/Mahou_ney"
-    ]
-  },
-  {
-    "name": "keyboard-layout",
-    "count": 2,
-    "totalStars": 43,
-    "topRepositories": [
-      "BladeMight/Mahou",
-      "MrDrone-ru/Mahou_ney"
-    ]
-  },
-  {
-    "name": "snippets",
-    "count": 2,
-    "totalStars": 43,
-    "topRepositories": [
-      "BladeMight/Mahou",
-      "MrDrone-ru/Mahou_ney"
-    ]
-  },
-  {
-    "name": "auto-switching",
-    "count": 2,
-    "totalStars": 43,
-    "topRepositories": [
-      "BladeMight/Mahou",
-      "MrDrone-ru/Mahou_ney"
-    ]
-  },
-  {
-    "name": "hooks",
-    "count": 2,
-    "totalStars": 43,
-    "topRepositories": [
-      "BladeMight/Mahou",
-      "MrDrone-ru/Mahou_ney"
-    ]
-  },
-  {
-    "name": "dot-net",
-    "count": 2,
-    "totalStars": 43,
-    "topRepositories": [
-      "BladeMight/Mahou",
-      "MrDrone-ru/Mahou_ney"
+      "DuarteSantos/openGym",
+      "ToolAnchor/websitegeek-seo-suite-tools"
     ]
   },
   {
@@ -839,15 +754,6 @@
     ]
   },
   {
-    "name": "rest-api",
-    "count": 2,
-    "totalStars": 2,
-    "topRepositories": [
-      "undefinedx96/mernix",
-      "WebPlay/server"
-    ]
-  },
-  {
     "name": "osint-tools",
     "count": 2,
     "totalStars": 2,
@@ -881,15 +787,6 @@
     "topRepositories": [
       "K3ysTr0K3R/METIS",
       "K3ysTr0K3R/CVE-2018-9995-EXPLOIT"
-    ]
-  },
-  {
-    "name": "scoop",
-    "count": 2,
-    "totalStars": 1,
-    "topRepositories": [
-      "magicedy/scoop-bucket-m",
-      "magicedy/Scoop"
     ]
   },
   {
@@ -1073,7 +970,25 @@
     ]
   },
   {
+    "name": "agent-skills",
+    "count": 2,
+    "totalStars": 0,
+    "topRepositories": [
+      "pckiller2016/ponytail",
+      "rubayet123/rea"
+    ]
+  },
+  {
     "name": "ai-agents",
+    "count": 2,
+    "totalStars": 0,
+    "topRepositories": [
+      "pckiller2016/ponytail",
+      "rubayet123/rea"
+    ]
+  },
+  {
+    "name": "claude-code",
     "count": 2,
     "totalStars": 0,
     "topRepositories": [
@@ -1239,7 +1154,39 @@
     ]
   },
   {
+    "name": "windows",
+    "count": 1,
+    "totalStars": 43,
+    "topRepositories": [
+      "BladeMight/Mahou"
+    ]
+  },
+  {
+    "name": "winapi",
+    "count": 1,
+    "totalStars": 43,
+    "topRepositories": [
+      "BladeMight/Mahou"
+    ]
+  },
+  {
+    "name": "keyboard-layout",
+    "count": 1,
+    "totalStars": 43,
+    "topRepositories": [
+      "BladeMight/Mahou"
+    ]
+  },
+  {
     "name": "c-sharp",
+    "count": 1,
+    "totalStars": 43,
+    "topRepositories": [
+      "BladeMight/Mahou"
+    ]
+  },
+  {
+    "name": "snippets",
     "count": 1,
     "totalStars": 43,
     "topRepositories": [
@@ -1271,7 +1218,31 @@
     ]
   },
   {
+    "name": "auto-switching",
+    "count": 1,
+    "totalStars": 43,
+    "topRepositories": [
+      "BladeMight/Mahou"
+    ]
+  },
+  {
+    "name": "hooks",
+    "count": 1,
+    "totalStars": 43,
+    "topRepositories": [
+      "BladeMight/Mahou"
+    ]
+  },
+  {
     "name": "shift-pause",
+    "count": 1,
+    "totalStars": 43,
+    "topRepositories": [
+      "BladeMight/Mahou"
+    ]
+  },
+  {
+    "name": "dot-net",
     "count": 1,
     "totalStars": 43,
     "topRepositories": [
@@ -1927,6 +1898,14 @@
     ]
   },
   {
+    "name": "rest-api",
+    "count": 1,
+    "totalStars": 2,
+    "topRepositories": [
+      "WebPlay/server"
+    ]
+  },
+  {
     "name": "backend",
     "count": 1,
     "totalStars": 2,
@@ -1996,22 +1975,6 @@
     "totalStars": 2,
     "topRepositories": [
       "K3ysTr0K3R/METIS"
-    ]
-  },
-  {
-    "name": "scoop-apps",
-    "count": 1,
-    "totalStars": 1,
-    "topRepositories": [
-      "magicedy/scoop-bucket-m"
-    ]
-  },
-  {
-    "name": "scoop-bucket",
-    "count": 1,
-    "totalStars": 1,
-    "topRepositories": [
-      "magicedy/scoop-bucket-m"
     ]
   },
   {
@@ -3143,126 +3106,6 @@
     ]
   },
   {
-    "name": "crud-application",
-    "count": 1,
-    "totalStars": 0,
-    "topRepositories": [
-      "undefinedx96/mernix"
-    ]
-  },
-  {
-    "name": "express",
-    "count": 1,
-    "totalStars": 0,
-    "topRepositories": [
-      "undefinedx96/mernix"
-    ]
-  },
-  {
-    "name": "mern-project",
-    "count": 1,
-    "totalStars": 0,
-    "topRepositories": [
-      "undefinedx96/mernix"
-    ]
-  },
-  {
-    "name": "mongodb",
-    "count": 1,
-    "totalStars": 0,
-    "topRepositories": [
-      "undefinedx96/mernix"
-    ]
-  },
-  {
-    "name": "typescript",
-    "count": 1,
-    "totalStars": 0,
-    "topRepositories": [
-      "undefinedx96/mernix"
-    ]
-  },
-  {
-    "name": "video-player",
-    "count": 1,
-    "totalStars": 0,
-    "topRepositories": [
-      "undefinedx96/mernix"
-    ]
-  },
-  {
-    "name": "input-history",
-    "count": 1,
-    "totalStars": 0,
-    "topRepositories": [
-      "MrDrone-ru/Mahou_ney"
-    ]
-  },
-  {
-    "name": "mahouney",
-    "count": 1,
-    "totalStars": 0,
-    "topRepositories": [
-      "MrDrone-ru/Mahou_ney"
-    ]
-  },
-  {
-    "name": "emacs",
-    "count": 1,
-    "totalStars": 0,
-    "topRepositories": [
-      "gitea/go-org"
-    ]
-  },
-  {
-    "name": "org-mode",
-    "count": 1,
-    "totalStars": 0,
-    "topRepositories": [
-      "gitea/go-org"
-    ]
-  },
-  {
-    "name": "static-site",
-    "count": 1,
-    "totalStars": 0,
-    "topRepositories": [
-      "gitea/go-org"
-    ]
-  },
-  {
-    "name": "jenkins",
-    "count": 1,
-    "totalStars": 0,
-    "topRepositories": [
-      "Mark-Waite/git-plugin"
-    ]
-  },
-  {
-    "name": "plugin",
-    "count": 1,
-    "totalStars": 0,
-    "topRepositories": [
-      "Mark-Waite/git-plugin"
-    ]
-  },
-  {
-    "name": "installer",
-    "count": 1,
-    "totalStars": 0,
-    "topRepositories": [
-      "magicedy/Scoop"
-    ]
-  },
-  {
-    "name": "powershell",
-    "count": 1,
-    "totalStars": 0,
-    "topRepositories": [
-      "magicedy/Scoop"
-    ]
-  },
-  {
     "name": "amateur-radio",
     "count": 1,
     "totalStars": 0,
@@ -3295,51 +3138,83 @@
     ]
   },
   {
-    "name": "60fps",
+    "name": "museaiagent",
     "count": 1,
     "totalStars": 0,
     "topRepositories": [
-      "Kakato/lyric-video-skills"
+      "MuseAiBot/muse-recreations"
     ]
   },
   {
-    "name": "antigravity",
+    "name": "museaiagentic",
     "count": 1,
     "totalStars": 0,
     "topRepositories": [
-      "Kakato/lyric-video-skills"
+      "MuseAiBot/muse-recreations"
     ]
   },
   {
-    "name": "lyric-video",
+    "name": "museaiagents",
     "count": 1,
     "totalStars": 0,
     "topRepositories": [
-      "Kakato/lyric-video-skills"
+      "MuseAiBot/muse-recreations"
     ]
   },
   {
-    "name": "motion-graphics",
+    "name": "museaibymeta",
     "count": 1,
     "totalStars": 0,
     "topRepositories": [
-      "Kakato/lyric-video-skills"
+      "MuseAiBot/muse-recreations"
     ]
   },
   {
-    "name": "webgl2",
+    "name": "museaichat",
     "count": 1,
     "totalStars": 0,
     "topRepositories": [
-      "Kakato/lyric-video-skills"
+      "MuseAiBot/muse-recreations"
     ]
   },
   {
-    "name": "whisper",
+    "name": "museaicodes",
     "count": 1,
     "totalStars": 0,
     "topRepositories": [
-      "Kakato/lyric-video-skills"
+      "MuseAiBot/muse-recreations"
+    ]
+  },
+  {
+    "name": "museaimeta",
+    "count": 1,
+    "totalStars": 0,
+    "topRepositories": [
+      "MuseAiBot/muse-recreations"
+    ]
+  },
+  {
+    "name": "museaimodel",
+    "count": 1,
+    "totalStars": 0,
+    "topRepositories": [
+      "MuseAiBot/muse-recreations"
+    ]
+  },
+  {
+    "name": "museair",
+    "count": 1,
+    "totalStars": 0,
+    "topRepositories": [
+      "MuseAiBot/muse-recreations"
+    ]
+  },
+  {
+    "name": "museaiusa",
+    "count": 1,
+    "totalStars": 0,
+    "topRepositories": [
+      "MuseAiBot/muse-recreations"
     ]
   },
   {

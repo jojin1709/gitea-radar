@@ -3,8 +3,8 @@
     "id": "other",
     "name": "Other",
     "description": "Uncategorized and emerging open-source software",
-    "count": 272,
-    "totalStars": 873,
+    "count": 281,
+    "totalStars": 880,
     "iconName": "Folder",
     "topRepositories": [
       "gitea/gitea-mcp",
@@ -25,20 +25,20 @@
       "DuarteSantos/openGym",
       "cp-api-mirror/wl",
       "CyberShell/hostfiles",
-      "loki-s3c/ctf-casefiles",
-      "jc-denton/OPSEC-OSINT-Tools"
+      "jc-denton/OPSEC-OSINT-Tools",
+      "dadidang/zinc"
     ]
   },
   {
     "id": "ai",
     "name": "AI",
     "description": "Artificial intelligence, LLMs, neural networks, and generative models",
-    "count": 28,
-    "totalStars": 22,
+    "count": 27,
+    "totalStars": 21,
     "iconName": "Sparkles",
     "topRepositories": [
       "nazdridoy/ngpt",
-      "jichangtuijian/2027VPN",
+      "mathbook.cafe/changes",
       "zaccesss/phaemos",
       "zaccesss/dotfiles",
       "siebly/bitget-futures-trigger-orders-nodejs"
@@ -63,7 +63,7 @@
     "id": "web",
     "name": "Web",
     "description": "Frontend frameworks, fullstack web apps, web components, and WASM",
-    "count": 18,
+    "count": 20,
     "totalStars": 77,
     "iconName": "Globe",
     "topRepositories": [
@@ -71,7 +71,7 @@
       "lunny/tango",
       "nettleweb/nettleweb",
       "WebPlay/client",
-      "zaccesss/melophos"
+      "zaccesss/zacess"
     ]
   },
   {
@@ -101,7 +101,7 @@
       "goftp/server",
       "gitea/helm-actions",
       "goftp/ftpd",
-      "Griefed/ServerPackCreator"
+      "zaccesss/melophos"
     ]
   },
   {
@@ -135,33 +135,33 @@
     ]
   },
   {
-    "id": "developer-tools",
-    "name": "Developer Tools",
-    "description": "Compilers, linters, debuggers, SDKs, formatters, and IDE utilities",
-    "count": 7,
-    "totalStars": 67,
-    "iconName": "Wrench",
-    "topRepositories": [
-      "gitea/go-sdk",
-      "gitea/sdk.js",
-      "AuberyLis/FillyFill",
-      "zaccesss/dotfiles",
-      "hexmos/FreeDevTools"
-    ]
-  },
-  {
     "id": "databases",
     "name": "Databases",
     "description": "Relational databases, NoSQL, ORM, key-value stores, and caching layers",
-    "count": 6,
+    "count": 7,
     "totalStars": 417,
     "iconName": "Database",
     "topRepositories": [
       "xorm/xorm",
       "zaccesss/melophos",
       "zaccesss/phaemos",
-      "serpdotai/bark-with-voice-clone",
-      "Falcon/Falcon.StoredProcedureRunner"
+      "undefinedx96/mernix",
+      "serpdotai/bark-with-voice-clone"
+    ]
+  },
+  {
+    "id": "developer-tools",
+    "name": "Developer Tools",
+    "description": "Compilers, linters, debuggers, SDKs, formatters, and IDE utilities",
+    "count": 6,
+    "totalStars": 67,
+    "iconName": "Wrench",
+    "topRepositories": [
+      "gitea/go-sdk",
+      "gitea/sdk.js",
+      "zaccesss/dotfiles",
+      "hexmos/FreeDevTools",
+      "pckiller2016/ponytail"
     ]
   },
   {
@@ -188,10 +188,10 @@
     "iconName": "GraduationCap",
     "topRepositories": [
       "gitea/awesome-gitea",
-      "loki-s3c/ctf-casefiles",
-      "zaccesss/melophos",
       "zaccesss/zacess",
-      "zaccesss/phaemos"
+      "zaccesss/melophos",
+      "zaccesss/phaemos",
+      "bensams/671"
     ]
   },
   {

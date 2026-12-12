@@ -1,8 +1,8 @@
 [
   {
     "name": "Go",
-    "count": 60,
-    "totalStars": 1544,
+    "count": 59,
+    "totalStars": 1545,
     "color": "#00ADD8",
     "topRepositories": [
       "xorm/xorm",
@@ -14,20 +14,20 @@
   },
   {
     "name": "Markdown",
-    "count": 7,
-    "totalStars": 262,
+    "count": 9,
+    "totalStars": 263,
     "color": "#64748B",
     "topRepositories": [
       "gitea/awesome-gitea",
       "xorm/manual-zh-CN",
       "gitea/gitea-tea-skill",
-      "sunwinigamingvn/sunwin",
+      "andreimerlescu/andreimerlescu",
       "tobinhale/pathways-notes"
     ]
   },
   {
     "name": "Java",
-    "count": 21,
+    "count": 18,
     "totalStars": 181,
     "color": "#B07219",
     "topRepositories": [
@@ -40,8 +40,8 @@
   },
   {
     "name": "JavaScript",
-    "count": 27,
-    "totalStars": 119,
+    "count": 32,
+    "totalStars": 124,
     "color": "#F1E05A",
     "topRepositories": [
       "DuarteSantos/openGym",
@@ -63,15 +63,15 @@
   },
   {
     "name": "C++",
-    "count": 7,
+    "count": 10,
     "totalStars": 69,
     "color": "#F34B7D",
     "topRepositories": [
       "akouzoukos/apotris",
       "JerryALT/iw3sp_mod",
       "sasko.usinov/orbitiny-desktop",
-      "dreadcraftre/Swarm-SDK",
-      "dreadcraftre/left4dead2_src"
+      "hikaru1984/newrl",
+      "dreadcraftre/portal2_src"
     ]
   },
   {
@@ -95,27 +95,27 @@
     "topRepositories": [
       "BladeMight/Mahou",
       "Eldesan/wotlk-windows-launcher",
+      "Demtakeniri/Rune-Walkers",
       "othertime/gratisforgratis",
-      "UT/WinFormTest",
       "Maksim_Karpov/winPizzaHub"
     ]
   },
   {
     "name": "HTML",
-    "count": 19,
-    "totalStars": 34,
+    "count": 17,
+    "totalStars": 35,
     "color": "#E34C26",
     "topRepositories": [
       "gitea/theme",
       "gitea/website",
       "xorm/website2",
-      "arab-aqeelat/arab-aqeelat",
-      "brandymullins290cg224/convert-notes-cg224"
+      "agent-skills/agent-skills",
+      "thebenmeadows/tbm"
     ]
   },
   {
     "name": "Python",
-    "count": 41,
+    "count": 46,
     "totalStars": 33,
     "color": "#3572A5",
     "topRepositories": [
@@ -123,7 +123,7 @@
       "MyEMS/MyEMS",
       "vsnits/Phibrajry",
       "nazdridoy/ngpt",
-      "WAMCoin/wam-coin"
+      "zzx19/web---"
     ]
   },
   {
@@ -139,15 +139,15 @@
   },
   {
     "name": "Shell",
-    "count": 13,
+    "count": 12,
     "totalStars": 25,
     "color": "#89E051",
     "topRepositories": [
       "QYG2297248353/appstore-1panel",
       "gitea/test-openldap",
-      "Han/Han.GJK",
-      "ChesterTsai/NLIS",
-      "catfromplan9/overlay-from-plan9"
+      "mathbook.cafe/changes",
+      "zaccesss/dotfiles",
+      "honeok/kubernetes-config"
     ]
   },
   {
@@ -162,37 +162,37 @@
   },
   {
     "name": "Ruby",
-    "count": 2,
+    "count": 3,
     "totalStars": 21,
     "color": "#701516",
     "topRepositories": [
       "gitea/homebrew-gitea",
+      "HomebrewUpdateBot/brew",
       "xy/aptools"
     ]
   },
   {
     "name": "Makefile",
-    "count": 4,
+    "count": 3,
     "totalStars": 16,
     "color": "#64748B",
     "topRepositories": [
       "rozhuk.im/freebsd-ports",
       "gitea/actions-proto-def",
-      "Mnskkyy/proprietary_vendor_xiaomi_miuicamera",
       "gitea/redirects"
     ]
   },
   {
     "name": "C",
-    "count": 13,
+    "count": 9,
     "totalStars": 15,
     "color": "#555555",
     "topRepositories": [
       "rozhuk.im/freebsd",
       "SeeTheWall/shader-desk",
-      "postgis/postgis",
+      "IceThorn/OpenGame",
       "theweathervane/a3mx",
-      "gabordemooij/xoscript"
+      "postgis/postgis"
     ]
   },
   {
@@ -208,27 +208,26 @@
   },
   {
     "name": "CSS",
-    "count": 4,
+    "count": 3,
     "totalStars": 10,
     "color": "#563D7C",
     "topRepositories": [
       "goftp/ftpd",
       "curben/blog",
-      "pooneyy/1Panel-Appstore",
-      "jefflance/chezmoi"
+      "pooneyy/1Panel-Appstore"
     ]
   },
   {
     "name": "Rust",
-    "count": 7,
+    "count": 5,
     "totalStars": 7,
     "color": "#DEA584",
     "topRepositories": [
       "pipelight/pipelight",
       "Goubayu_WuTeng/Turtle-WOW-BENILLA",
-      "Kitty314/Kitty-enc",
-      "Kitty314/kitty_enc_dev",
-      "BillHuang/hyperlane"
+      "zaccesss/zacess",
+      "aoer/AoC2026",
+      "woolster2020/vc"
     ]
   },
   {
@@ -295,13 +294,15 @@
   },
   {
     "name": "Lua",
-    "count": 3,
+    "count": 8,
     "totalStars": 1,
     "color": "#000080",
     "topRepositories": [
-      "bsbana/Loader",
-      "trulyouo/QuantumOnyx",
-      "YCaTGameRT/CaT_VoxeLibre_Tools"
+      "SongHub/Nakaka",
+      "Hyperion/HyperionOS",
+      "cru-sh/wow1.14--",
+      "cschalkwijk/mOS",
+      "luckyscripteo-design/MurderMystery2"
     ]
   },
   {
@@ -322,6 +323,15 @@
     "color": "#7E7EFF",
     "topRepositories": [
       "techknowlogick/tklk-flake"
+    ]
+  },
+  {
+    "name": "templ",
+    "count": 1,
+    "totalStars": 1,
+    "color": "#64748B",
+    "topRepositories": [
+      "magicedy/scoop-bucket-m"
     ]
   },
   {
@@ -370,21 +380,49 @@
     ]
   },
   {
-    "name": "TSQL",
-    "count": 1,
+    "name": "Dart",
+    "count": 2,
     "totalStars": 0,
-    "color": "#64748B",
+    "color": "#00B4AB",
     "topRepositories": [
-      "vianandaMegaria/source"
+      "ProjectFS/nearwhite",
+      "application/coco_clipboard_scanner"
     ]
   },
   {
-    "name": "AsciiDoc",
+    "name": "PHP",
+    "count": 1,
+    "totalStars": 0,
+    "color": "#4F5D95",
+    "topRepositories": [
+      "canonex/Apprendiamo"
+    ]
+  },
+  {
+    "name": "Standard ML",
     "count": 1,
     "totalStars": 0,
     "color": "#64748B",
     "topRepositories": [
-      "GravitonForge/Bookmarks"
+      "zcxt-public/controls"
+    ]
+  },
+  {
+    "name": "mcfunction",
+    "count": 1,
+    "totalStars": 0,
+    "color": "#64748B",
+    "topRepositories": [
+      "wifi-left/Map-MiniGames"
+    ]
+  },
+  {
+    "name": "Erlang",
+    "count": 1,
+    "totalStars": 0,
+    "color": "#64748B",
+    "topRepositories": [
+      "jvubo9skvemf4/jaxlink"
     ]
   },
   {
@@ -412,42 +450,6 @@
     "color": "#64748B",
     "topRepositories": [
       "irvineusedcars/ca-vehicle-sales-tax-hx"
-    ]
-  },
-  {
-    "name": "Erlang",
-    "count": 1,
-    "totalStars": 0,
-    "color": "#64748B",
-    "topRepositories": [
-      "jvubo9skvemf4/jaxlink"
-    ]
-  },
-  {
-    "name": "M3U",
-    "count": 1,
-    "totalStars": 0,
-    "color": "#64748B",
-    "topRepositories": [
-      "Tuhermanofeo/IPTV"
-    ]
-  },
-  {
-    "name": "TeX",
-    "count": 1,
-    "totalStars": 0,
-    "color": "#64748B",
-    "topRepositories": [
-      "gittest26-itp/Test-Sync-2"
-    ]
-  },
-  {
-    "name": "Dart",
-    "count": 1,
-    "totalStars": 0,
-    "color": "#00B4AB",
-    "topRepositories": [
-      "application/coco_clipboard_scanner"
     ]
   }
 ]
